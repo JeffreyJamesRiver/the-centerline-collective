@@ -85,6 +85,274 @@
           }
         }
       ]
+    },
+    {
+      "id": "sec_s80sphwfhj",
+      "preset": "component/cl-episodes@1",
+      "label": "Centerline podcast",
+      "anchor": "podcasts",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_6t0fzmekyg",
+          "type": "component/cl-episodes",
+          "v": 1,
+          "fields": {
+            "about": "As men, a lot is expected of us, and sometimes, confusingly, too much. Jeff and Micha made The Better Bozo to wade into the personal and collective dissonance men are living with, tease it apart, and help us all grow into the Better Bozos we hope to become.",
+            "ctaLabel": "All episodes",
+            "episodes": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/0knuvoaUAxNido7yVgVA5x"
+                },
+                "num": "Ep 13",
+                "title": "Season 1 wrap-up with Micha and Jeff"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2JUIqqojVYeqg1X9zFG8H6"
+                },
+                "num": "Ep 12",
+                "title": "Piéter Van Winkle on men's work, initiation and purpose"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4vEsvwuTlVFiUJhvBkE3gb"
+                },
+                "num": "Ep 11",
+                "title": "Ariel Vegosen on gender, sex, and the difference between them"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/77S8sGxG1iqT1RdgpGwjUL"
+                },
+                "num": "Ep 10",
+                "title": "Stephanie Lepp of the podcast Reckonings"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4PL5CdAsfLt4POV0u4QLlk"
+                },
+                "num": "Ep 9",
+                "title": "Andrew Boyd on A Better Catastrophe & the Post-Asshole Man"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4R6PC7xrIFL6pB6bkR72q6"
+                },
+                "num": "Ep 8",
+                "title": "Robyn Swirling on sexual harassment in the workplace & strategies for change"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/67oZXiYPFcg47jXnSYRHkn"
+                },
+                "num": "Bonus",
+                "title": "Jason Lange, founder of Evolutionary.Men & filmmaker"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/5uM8oUd4MT3XIz23OlnQrP"
+                },
+                "num": "Ep 7",
+                "title": "Jason Lange, founder of Evolutionary.Men & filmmaker"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/0kQllZEJWwmMbFu1cruGSo"
+                },
+                "num": "Ep 6",
+                "title": "Abraham Lateiner of Freedom Beyond"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4oM9pkpeipJixIMVYDS7IM"
+                },
+                "num": "Bonus",
+                "title": "Steve Benedetto, civil rights lawyer"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/1r2EI7w8j0pOpF6S05AviS"
+                },
+                "num": "Ep 5",
+                "title": "Steve Benedetto, civil rights lawyer"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2HGLo5PC5XA4ip7DVL2Bfb"
+                },
+                "num": "Ep 4",
+                "title": "The Reverend Teri D. Ciacchi, MSW"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2CW4Xln0DQvmszhA3puOmr"
+                },
+                "num": "Ep 3",
+                "title": "Josh Schott & Greg Horwitch, Organizing White Men for Collective Liberation"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/1JUpCeNiwcHyGlY6xuWZZT"
+                },
+                "num": "Ep 2",
+                "title": "Get to know the Bozos, part 2"
+              }
+            ],
+            "eyebrow": "Podcast",
+            "hosts": "Hosted by Jeff Howard & Micha Kurz",
+            "show": "The Better Bozo",
+            "cta": {
+              "type": "url",
+              "url": "https://www.buzzsprout.com/822157"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_h68qhp6w5y",
+      "preset": "component/cl-episodes@1",
+      "label": "Centerline podcast",
+      "anchor": "integral-edge",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_frg69h12v9",
+          "type": "component/cl-episodes",
+          "v": 1,
+          "fields": {
+            "about": "Keith's show on masculinity, shadow, awakening and human development. These are the episodes most focused on men's work and living well.",
+            "ctaLabel": "Listen on Spotify",
+            "episodes": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/?p=409568"
+                },
+                "num": "Men",
+                "title": "Redefining the Masculine (Without Losing the Man)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/the-sword-and-the-lotus-sacred-masculinity-in-a-time-of-metacrisis"
+                },
+                "num": "Men",
+                "title": "The Sword and the Lotus: Sacred Masculinity in a Time of Metacrisis"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/men-meaning-and-the-rise-of-the-new-right/"
+                },
+                "num": "Men",
+                "title": "Men, Meaning, and the Rise of the New Right, with Jason Lange & Raymond Fismer"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/how-to-build-a-life-worth-living/"
+                },
+                "num": "Life",
+                "title": "How to Build a Life Worth Living, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/from-attainment-to-attunement/"
+                },
+                "num": "Life",
+                "title": "From Attainment to Attunement, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/becoming-whole-in-a-divided-world/"
+                },
+                "num": "Life",
+                "title": "Becoming Whole in a Divided World, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/the-sacred-gap-shadow-trauma-and-the-post-tragic-life/"
+                },
+                "num": "Shadow",
+                "title": "The Sacred Gap: Shadow, Trauma, and the Post-Tragic Life, with Alexander Love"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/awakening-through-the-body/"
+                },
+                "num": "Body",
+                "title": "Awakening Through the Body, with Miles Kessler"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/waking-up-was-the-easy-part/"
+                },
+                "num": "Zen",
+                "title": "Waking Up Was the Easy Part, with Zen priest Chad Bennett"
+              }
+            ],
+            "eyebrow": "Podcast",
+            "hosts": "Hosted by Keith Martin-Smith · Integral Life",
+            "show": "The Integral Edge",
+            "cta": {
+              "type": "url",
+              "url": "https://open.spotify.com/show/2YhjfdbPe380VHGYY4nnl7"
+            }
+          }
+        }
+      ]
     }
   ]
 }
