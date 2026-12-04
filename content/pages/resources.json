@@ -353,6 +353,370 @@
           }
         }
       ]
+    },
+    {
+      "id": "sec_v7ttkanq03",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
+      "anchor": "guest-appearances",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_xt3yj0e0fw",
+          "type": "component/cl-cards",
+          "v": 1,
+          "fields": {
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://ourfabriq.com/podcast/lean-into-discomfort-lessons-from-mens-groups"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeff Howard · Fabriq",
+                "text": "What led Jeff to men's groups, what actually happens in those meetings, and the growth that comes from slowing down and leaning into discomfort.",
+                "title": "Lean Into Discomfort: Lessons from Men's Groups"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-1/B0C5QTY64L"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeffrey Howard · Interview",
+                "text": "Jeffrey on his work with men, women and men's groups in an emotion-focused, body-centered way.",
+                "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 1)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-2/B0C6FBDPQZ"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeffrey Howard · Interview",
+                "text": "Part two, including his men's groups on sex, intimacy, wound and sovereignty.",
+                "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 2)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://podbay.fm/p/evolving-earth-podcast/e/1589896800"
+                },
+                "linkLabel": "Listen",
+                "meta": "Marco Lam · Evolving Earth #15",
+                "text": "Marco on permaculture, Chinese medicine, fulfilling our spiritual contract, and repairing our relationship with the natural world.",
+                "title": "Permaculture, Plant Teachers & Becoming an Integrated Human"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://playpodcasts.com/podcasts/buddhist-geeks/a-heart-blown-open"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · Buddhist Geeks",
+                "text": "Keith on his book and Jun Po's Mondo Zen, a path that joins awakening with emotional maturity.",
+                "title": "A Heart Blown Open"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.everand.com/podcast/697649395/27-Zen-Kung-Fu-and-Post-Modern-Spirituality-with-Keith-Martin-Smith"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · A State of Mind #27",
+                "text": "How Keith found meditation, and his path through Tibetan and Zen Buddhism and the martial arts.",
+                "title": "Zen, Kung Fu & Post-Modern Spirituality"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://everydaymartialartist.com/keith-m"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · Everyday Martial Artist #174",
+                "text": "Keith on martial arts, writing, Zen and men's coaching.",
+                "title": "Integrated Martial Arts"
+              }
+            ],
+            "columns": "3",
+            "eyebrow": "Podcasts",
+            "headline": "Guest appearances",
+            "numbered": "no",
+            "intro": "Conversations where Jeffrey, Keith and Marco are the guests."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_ba5rxysve5",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
+      "anchor": "videos",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_j23kyph2yj",
+          "type": "component/cl-cards",
+          "v": 1,
+          "fields": {
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://youtu.be/1NXfZ6OBQQI"
+                },
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith",
+                "text": "Nearly everyone can define toxic masculinity. Few can say what healthy masculinity looks like. Keith takes that on.",
+                "title": "Redefining the Masculine"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://youtu.be/EV2mlCO4xSI"
+                },
+                "linkLabel": "Watch",
+                "meta": "Episode 63",
+                "text": "A conversation on making better messes.",
+                "title": "Make Better Messes"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.youtube.com/watch?v=Z6Yv3gVkYEI"
+                },
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith · Zen",
+                "text": "A short Zen teaching from Keith.",
+                "title": "Can You Choose Enlightenment?"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.youtube.com/watch?v=jGpkmAW76UE"
+                },
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith · Northern Kung Fu",
+                "text": "A beginner's form from the Northern Kung Fu lineage.",
+                "title": "A Beginner's Kung Fu Form"
+              }
+            ],
+            "columns": "2",
+            "eyebrow": "Videos",
+            "headline": "Short videos",
+            "numbered": "yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_db8tjbx3ez",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
+      "anchor": "books",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "light-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_xk6y3k61n5",
+          "type": "component/cl-cards",
+          "v": 1,
+          "fields": {
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/1583947647"
+                },
+                "linkLabel": "Find the book",
+                "meta": "With Jun Po Denis Kelly Roshi · 2014",
+                "text": "Enlightenment, emotional maturity, and what it really takes to wake up.",
+                "title": "The Heart of Zen"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/"
+                },
+                "linkLabel": "Learn more",
+                "meta": "Integral Life Publishing · 2022",
+                "text": "Where enlightened states meet healthy functioning in everyday life, including shadow, trauma and attachment.",
+                "title": "When the Buddha Needs Therapy"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/0578610353"
+                },
+                "linkLabel": "Find the book",
+                "meta": "Biography of Jun Po Denis Kelly Roshi",
+                "text": "The story of Keith's teacher: a journey from a psychedelic awakening to a lifelong pursuit of Zen.",
+                "title": "A Heart Blown Open"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/0692116001"
+                },
+                "linkLabel": "Find the book",
+                "meta": "Perception Press · 2018",
+                "text": "Stories that are raw, riveting and relatable.",
+                "title": "Only Everything"
+              }
+            ],
+            "columns": "2",
+            "eyebrow": "Books",
+            "headline": "Books by Keith Martin-Smith",
+            "numbered": "no"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_n921dtghdk",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
+      "anchor": "writing",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_614hqvym2d",
+          "type": "component/cl-cards",
+          "v": 1,
+          "fields": {
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/p/the-value-of-discomfort"
+                },
+                "linkLabel": "Read",
+                "meta": "Jeffrey James · In The River",
+                "text": "A short essay on why discomfort is necessary, and even valuable.",
+                "title": "The Value of Discomfort"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/p/long-time-reader-first-time-poster"
+                },
+                "linkLabel": "Read",
+                "meta": "Jeffrey James · In The River",
+                "text": "On beginning something new: why Jeffrey started writing about men's work.",
+                "title": "Long Time Reader, First Time Poster"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/what-is-a-man"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith",
+                "title": "What is a Man? (and why does it matter?)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/5-problems-with-a-spiritual-identity"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith",
+                "title": "5 Problems with a Spiritual Identity"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/shadow-and-awakening-a-guide"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith · Shadow and awakening",
+                "title": "Why Do Spiritual Teachers Keep F@&king Up?"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://voyagedenver.com/interview/meet-jeff-james-howard-three-leaves-counseling-boulder/"
+                },
+                "linkLabel": "Read",
+                "meta": "Interview · Voyage Denver",
+                "title": "Meet Jeff James Howard"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://buddhistdoor.net/?p=2228"
+                },
+                "linkLabel": "Read",
+                "meta": "Feature on Keith · Buddhistdoor Global",
+                "title": "Kung Fu and the Path of Integration"
+              }
+            ],
+            "columns": "3",
+            "eyebrow": "Writing",
+            "headline": "Essays & articles",
+            "numbered": "no"
+          }
+        }
+      ]
     }
   ]
 }
