@@ -1,0 +1,129 @@
+{
+  "name": "cl-man",
+  "label": "Centerline profile",
+  "description": "One man's profile: framed portrait (or initials until a photo arrives), name, role, bio, tags and links, with contour lines behind the photo.",
+  "version": 1,
+  "category": "team",
+  "fields": {
+    "bio": {
+      "kind": "richText",
+      "label": "Bio"
+    },
+    "initials": {
+      "kind": "text",
+      "label": "Initials (shown until a photo is added)",
+      "maxLength": 4
+    },
+    "links": {
+      "kind": "list",
+      "label": "Links",
+      "optional": true,
+      "fields": {
+        "label": {
+          "kind": "text",
+          "label": "Label",
+          "maxLength": 50
+        },
+        "link": {
+          "kind": "link",
+          "label": "Link"
+        }
+      },
+      "min": 0,
+      "max": 5,
+      "itemLabel": "label"
+    },
+    "name": {
+      "kind": "text",
+      "label": "Name",
+      "maxLength": 60
+    },
+    "photo": {
+      "kind": "image",
+      "label": "Photo",
+      "optional": true
+    },
+    "role": {
+      "kind": "text",
+      "label": "Role line",
+      "maxLength": 120
+    },
+    "side": {
+      "kind": "select",
+      "label": "Photo side",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ]
+    },
+    "tags": {
+      "kind": "list",
+      "label": "Tags",
+      "optional": true,
+      "fields": {
+        "label": {
+          "kind": "text",
+          "label": "Tag",
+          "maxLength": 30
+        }
+      },
+      "min": 0,
+      "max": 8,
+      "itemLabel": "label"
+    }
+  },
+  "defaults": {
+    "bio": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Bio text."
+            }
+          ]
+        }
+      ]
+    },
+    "initials": "JJH",
+    "links": [
+      {
+        "label": "Website",
+        "link": {
+          "type": "url",
+          "url": "https://example.com"
+        }
+      }
+    ],
+    "name": "Jeffrey James Howard",
+    "role": "Psychotherapist · Men's group leader · Soul guide",
+    "side": "left",
+    "tags": [
+      {
+        "label": "Psychotherapy"
+      }
+    ]
+  },
+  "template": "<article class=\"mp\" data-side=\"{{side}}\">\n  <div class=\"mp__notch\" aria-hidden=\"true\"></div>\n  <div class=\"mp__in\">\n    <div class=\"mp__media\">\n      <div class=\"mp__topo\" aria-hidden=\"true\"></div>\n      <div class=\"mp__frame\">\n        {{#if photo}}{{image photo sizes=\"(max-width: 767px) 90vw, 380px\" aspect=\"4:5\" fit=\"cover\"}}{{else}}<div class=\"mp__ph\" role=\"img\" aria-label=\"Photo coming soon\"><span>{{initials}}</span></div>{{/if}}\n      </div>\n    </div>\n    <div class=\"mp__text\">\n      <h2 class=\"mp__name os-type-h1\">{{name}}</h2>\n      <p class=\"mp__role os-type-small\">{{role}}</p>\n      <div class=\"mp__bio\">{{rich bio}}</div>\n      {{#if tags}}<ul class=\"mp__tags\">{{#each tags}}<li>{{label}}</li>{{/each}}</ul>{{/if}}\n      {{#if links}}<div class=\"mp__links\">{{#each links}}{{#link link class=\"mp__link\"}}{{label}}<span class=\"mp__arrow\" aria-hidden=\"true\"></span>{{/link}}{{/each}}</div>{{/if}}\n    </div>\n  </div>\n</article>",
+  "css": ":scope{position:relative;overflow:hidden;isolation:isolate;}\n.mp__notch{position:absolute;top:0;left:50%;width:1px;height:64px;transform:translateX(-50%);background:linear-gradient(var(--os-color-accent),transparent);opacity:.7;}\n.mp__notch::after{content:\"\";position:absolute;top:0;left:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--os-color-accent);}\n.mp__in{max-width:1120px;margin:0 auto;padding:clamp(80px,9vw,128px) 24px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:start;}\n.mp[data-side=\"right\"] .mp__media{order:2;}\n.mp[data-side=\"right\"] .mp__in{grid-template-columns:minmax(0,7fr) minmax(0,4fr);}\n.mp__media{position:relative;}\n.mp__topo{position:absolute;inset:-30%;z-index:-1;background:repeating-radial-gradient(ellipse 100% 85% at 50% 50%,transparent 0 16px,color-mix(in oklab,var(--os-color-accent) 18%,transparent) 16px 17px);-webkit-mask-image:radial-gradient(circle,#000 25%,transparent 66%);mask-image:radial-gradient(circle,#000 25%,transparent 66%);}\n.mp__frame{position:relative;aspect-ratio:4/5;border:1px solid color-mix(in oklab,var(--os-color-text) 18%,transparent);padding:10px;background:color-mix(in oklab,var(--os-color-background) 85%,transparent);}\n.mp__frame::before,.mp__frame::after{content:\"\";position:absolute;width:28px;height:28px;border-color:var(--os-color-accent);border-style:solid;}\n.mp__frame::before{top:-6px;left:-6px;border-width:2px 0 0 2px;}\n.mp__frame::after{bottom:-6px;right:-6px;border-width:0 2px 2px 0;}\n.mp__frame picture,.mp__frame img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.85) contrast(1.05);}\n.mp__ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 120%,color-mix(in oklab,var(--os-color-accent) 30%,transparent),transparent 65%),linear-gradient(165deg,color-mix(in oklab,var(--os-color-text) 10%,var(--os-color-background)),var(--os-color-background));}\n.mp__ph span{font-family:var(--os-font-heading);font-size:var(--os-type-display-font-size);letter-spacing:.06em;color:color-mix(in oklab,var(--os-color-text) 28%,transparent);}\n.mp__name{margin:0;font-family:var(--os-font-heading);text-transform:uppercase;letter-spacing:.02em;line-height:1.02;color:var(--os-color-heading);}\n.mp__role{margin:var(--os-space-sm) 0 var(--os-space-lg);padding-bottom:var(--os-space-md);border-bottom:1px solid color-mix(in oklab,var(--os-color-text) 14%,transparent);letter-spacing:.16em;text-transform:uppercase;color:var(--os-color-accent);}\n.mp__bio{color:color-mix(in oklab,var(--os-color-text) 84%,transparent);}\n.mp__bio p{margin:0 0 1em;}\n.mp__tags{list-style:none;margin:var(--os-space-lg) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}\n.mp__tags li{padding:6px 14px;border:1px solid color-mix(in oklab,var(--os-color-text) 20%,transparent);border-radius:999px;letter-spacing:.12em;text-transform:uppercase;font-size:var(--os-type-small-font-size);color:color-mix(in oklab,var(--os-color-text) 75%,transparent);}\n.mp__links{display:flex;flex-wrap:wrap;gap:var(--os-space-md);margin-top:var(--os-space-lg);}\n.mp__link{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:var(--os-color-heading);font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;}\n.mp__arrow{display:inline-block;width:22px;height:1px;background:var(--os-color-accent);position:relative;transition:width .25s ease;}\n.mp__arrow::after{content:\"\";position:absolute;right:0;top:-3px;width:7px;height:7px;border-top:1px solid var(--os-color-accent);border-right:1px solid var(--os-color-accent);transform:rotate(45deg);}\n.mp__link:hover{color:var(--os-color-accent);}\n.mp__link:hover .mp__arrow{width:34px;}\n.mp__link:focus-visible{outline:2px solid var(--os-color-accent);outline-offset:3px;}\n@media (max-width:767px){.mp__in,.mp[data-side=\"right\"] .mp__in{grid-template-columns:minmax(0,1fr);}.mp[data-side=\"right\"] .mp__media{order:0;}.mp__media{max-width:300px;}}\n@media (prefers-reduced-motion:reduce){.mp__arrow{transition:none}}",
+  "section": {
+    "width": "full",
+    "padding": {
+      "d": "none",
+      "m": "none"
+    }
+  },
+  "ai": {
+    "purpose": "Profile of one man in the community.",
+    "whenToUse": "The Men page, one section per man, alternate the photo side.",
+    "avoid": "Bios longer than about 180 words."
+  }
+}
