@@ -8,101 +8,53 @@
   },
   "sections": [
     {
-      "id": "sec_5ykpbyam19",
-      "preset": "starter/stack-12@1",
-      "anchor": "top",
+      "id": "sec_93dymh2cj2",
+      "preset": "component/cl-hero@1",
+      "label": "Centerline hero",
       "layout": {
         "mode": "stack",
         "columns": {
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_pgwhwqkjw2",
-          "type": "text",
+          "id": "blk_2v149rcs8c",
+          "type": "component/cl-hero",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "A community for men"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 1
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Come home"
-                    },
-                    {
-                      "type": "hardBreak"
-                    },
-                    {
-                      "type": "text",
-                      "text": "to your power."
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "A gathering place for men to learn, grow, expand, and return to the center of who they are."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_xknj60anpp",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "Explore the resources",
-            "link": {
-              "type": "page",
-              "page": "pg_0skkp2jszb"
+            "cta": {
+              "page": "pg_c67tc53bda",
+              "type": "page"
             },
-            "role": "primary"
-          }
-        },
-        {
-          "id": "blk_prk1sy8w04",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "Meet the men",
-            "link": {
-              "type": "page",
-              "page": "pg_0skkp2jszb"
+            "ctaLabel": "Explore the resources",
+            "eyebrow": "A community for men",
+            "headline": "Come home to your power.",
+            "intro": "A gathering place for men to learn, grow, expand, and return to the center of who they are.",
+            "more": {
+              "page": "pg_gynyynjh6a",
+              "type": "page"
             },
-            "role": "secondary"
+            "moreLabel": "Meet the men",
+            "size": "full"
           }
         }
       ]
     },
     {
-      "id": "sec_8pphtfhcqk",
-      "preset": "starter/stack-12@1",
+      "id": "sec_86mnp0wcgp",
+      "preset": "component/cl-statement@1",
+      "label": "Centerline statement",
       "anchor": "what-this-is",
       "layout": {
         "mode": "stack",
@@ -110,48 +62,25 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_4v0jrvsdf7",
-          "type": "text",
+          "id": "blk_x2202ghcze",
+          "type": "component/cl-statement",
           "v": 1,
           "fields": {
-            "content": {
+            "body": {
               "type": "doc",
               "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "What this is"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Strength with heart."
-                    },
-                    {
-                      "type": "hardBreak"
-                    },
-                    {
-                      "type": "text",
-                      "text": "Power without armor."
-                    }
-                  ]
-                },
                 {
                   "type": "paragraph",
                   "content": [
@@ -171,14 +100,18 @@
                   ]
                 }
               ]
-            }
+            },
+            "eyebrow": "What this is",
+            "headline": "Strength with heart.\nPower without armor.",
+            "texture": "right"
           }
         }
       ]
     },
     {
-      "id": "sec_4kjqkhzrzk",
-      "preset": "starter/stack-12@1",
+      "id": "sec_6xvft8w32e",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
       "anchor": "what-you-will-find",
       "layout": {
         "mode": "stack",
@@ -186,112 +119,66 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_f2b881e895",
-          "type": "text",
+          "id": "blk_t1jvnd8n86",
+          "type": "component/cl-cards",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "What you'll find here"
-                    }
-                  ]
+            "cards": [
+              {
+                "link": {
+                  "anchor": "podcasts",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
                 },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Learn. Grow. Expand. Come home."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_fz16064nqk",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
-              {
-                "heading": "Podcasts",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Honest conversations on masculinity, initiation, purpose, shadow and what it takes to become a better man, including The Better Bozo with Jeff Howard and Micha Kurz."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "linkLabel": "Listen",
+                "text": "Honest conversations on masculinity, initiation, purpose and shadow, including The Better Bozo with Jeff Howard and Micha Kurz, and Keith's Integral Edge.",
+                "title": "Podcasts"
               },
               {
-                "heading": "Short videos",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Teachings on redefining the masculine, Zen practice and martial arts. Start here when you have a few minutes and want something real."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "anchor": "videos",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                },
+                "linkLabel": "Watch",
+                "text": "Teachings on redefining the masculine, Zen practice and martial arts. Start here when you have a few minutes and want something real.",
+                "title": "Short videos"
               },
               {
-                "heading": "Books & writing",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Books and essays on awakening, emotional maturity and what it means to be a man, from author and Zen priest Keith Martin-Smith."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "anchor": "books",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                },
+                "linkLabel": "Read",
+                "text": "Books by author and Zen priest Keith Martin-Smith, and essays from Keith and Jeffrey on discomfort, awakening and what it means to be a man.",
+                "title": "Books & writing"
               }
             ],
             "columns": "3",
-            "aspect": "4:5"
+            "eyebrow": "What you'll find here",
+            "headline": "Learn. Grow. Expand. Come home.",
+            "numbered": "yes"
           }
         }
       ]
     },
     {
-      "id": "sec_kvdgt2dbqe",
-      "preset": "starter/stack-12@1",
+      "id": "sec_k5bnjhzhka",
+      "preset": "component/cl-statement@1",
+      "label": "Centerline statement",
       "anchor": "the-men",
       "layout": {
         "mode": "stack",
@@ -299,41 +186,25 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_ndybrhq376",
-          "type": "text",
+          "id": "blk_20ssmgff5m",
+          "type": "component/cl-statement",
           "v": 1,
           "fields": {
-            "content": {
+            "body": {
               "type": "doc",
               "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "The men behind it"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Three guides. Decades of men's work."
-                    }
-                  ]
-                },
                 {
                   "type": "paragraph",
                   "content": [
@@ -344,48 +215,24 @@
                   ]
                 }
               ]
-            }
-          }
-        },
-        {
-          "id": "blk_p2mczz40rg",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "Meet the men",
-            "link": {
-              "type": "page",
-              "page": "pg_0skkp2jszb"
             },
-            "role": "primary"
-          }
-        },
-        {
-          "id": "blk_92k0zaat28",
-          "type": "quote",
-          "v": 1,
-          "fields": {
-            "quote": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Access your power without becoming rigid. Keep your heart without collapsing."
-                    }
-                  ]
-                }
-              ]
-            }
+            "eyebrow": "The men behind it",
+            "headline": "Three guides.\nDecades of men's work.",
+            "texture": "left",
+            "cta": {
+              "page": "pg_gynyynjh6a",
+              "type": "page"
+            },
+            "ctaLabel": "Meet the men",
+            "quote": "Access your power without becoming rigid. Keep your heart without collapsing."
           }
         }
       ]
     },
     {
-      "id": "sec_c1fwaqnrsg",
-      "preset": "starter/stack-12@1",
+      "id": "sec_nyyjrtt44s",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
       "anchor": "start-here",
       "layout": {
         "mode": "stack",
@@ -393,105 +240,58 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_q8tk4h7fbn",
-          "type": "text",
+          "id": "blk_wvgc6hzhf7",
+          "type": "component/cl-cards",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Start here"
-                    }
-                  ]
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://youtu.be/1NXfZ6OBQQI"
                 },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Not sure where to begin?"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_br1xhm5xt0",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
-              {
-                "heading": "Watch",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Keith Martin-Smith on redefining the masculine, without losing the man."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith",
+                "text": "Redefining the masculine, without losing the man.",
+                "title": "Watch"
               },
               {
-                "heading": "Listen",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Jeff Howard on leaning into discomfort and what really happens in a men's group."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://ourfabriq.com/podcast/lean-into-discomfort-lessons-from-mens-groups"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeff Howard",
+                "text": "Leaning into discomfort, and what really happens in a men's group.",
+                "title": "Listen"
               },
               {
-                "heading": "Read",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "\"What is a Man? (and why does it matter?)\", an essay by Keith Martin-Smith."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/p/the-value-of-discomfort"
+                },
+                "linkLabel": "Read",
+                "meta": "Jeffrey James",
+                "text": "The Value of Discomfort: a short essay on why discomfort is necessary, and even valuable.",
+                "title": "Read"
               }
             ],
             "columns": "3",
-            "aspect": "4:5"
+            "eyebrow": "Start here",
+            "headline": "Not sure where to begin?",
+            "numbered": "no"
           }
         }
       ]
