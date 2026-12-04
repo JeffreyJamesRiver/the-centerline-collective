@@ -1,0 +1,103 @@
+{
+  "name": "cl-statement",
+  "label": "Centerline statement",
+  "description": "Two-column statement: heading with ember rule on the left, words on the right, optional big quote and button. Contour texture in the corner and a centerline notch at the top.",
+  "version": 1,
+  "category": "about",
+  "fields": {
+    "body": {
+      "kind": "richText",
+      "label": "Text"
+    },
+    "cta": {
+      "kind": "link",
+      "label": "Button link",
+      "optional": true
+    },
+    "ctaLabel": {
+      "kind": "text",
+      "label": "Button label",
+      "optional": true,
+      "maxLength": 40
+    },
+    "eyebrow": {
+      "kind": "text",
+      "label": "Small line above",
+      "optional": true,
+      "maxLength": 60
+    },
+    "headline": {
+      "kind": "text",
+      "label": "Headline",
+      "maxLength": 100,
+      "multiline": true
+    },
+    "quote": {
+      "kind": "text",
+      "label": "Quote (optional)",
+      "optional": true,
+      "maxLength": 200,
+      "multiline": true
+    },
+    "texture": {
+      "kind": "select",
+      "label": "Contour lines",
+      "options": [
+        {
+          "value": "right",
+          "label": "Top right"
+        },
+        {
+          "value": "left",
+          "label": "Bottom left"
+        },
+        {
+          "value": "none",
+          "label": "None"
+        }
+      ]
+    }
+  },
+  "defaults": {
+    "body": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "The Centerline Collective is a hub for men's work."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "type": "text",
+              "text": "Your centerline is the line you stand on."
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "What this is",
+    "headline": "Strength with heart.\nPower without armor.",
+    "texture": "right"
+  },
+  "template": "<div class=\"st\" data-texture=\"{{texture}}\">\n  <div class=\"st__topo\" aria-hidden=\"true\"></div>\n  <div class=\"st__notch\" aria-hidden=\"true\"></div>\n  <div class=\"st__in\">\n    <div class=\"st__head\">\n      {{#if eyebrow}}<p class=\"st__eye os-type-eyebrow\">{{eyebrow}}</p>{{/if}}\n      <h2 class=\"st__title os-type-h1\">{{headline}}</h2>\n      <span class=\"st__rule\" aria-hidden=\"true\"></span>\n    </div>\n    <div class=\"st__body os-type-lead\">{{rich body}}\n      {{#if cta}}<p class=\"st__cta\">{{#link cta class=\"st__btn\"}}{{ctaLabel}}{{/link}}</p>{{/if}}\n    </div>\n    {{#if quote}}<blockquote class=\"st__quote\"><span class=\"st__mark\" aria-hidden=\"true\">&ldquo;</span><p class=\"os-type-h2\">{{quote}}</p></blockquote>{{/if}}\n  </div>\n</div>",
+  "css": ":scope{position:relative;overflow:hidden;isolation:isolate;}\n.st__topo{position:absolute;width:900px;height:900px;z-index:-1;pointer-events:none;background:repeating-radial-gradient(ellipse 100% 80% at 50% 50%,transparent 0 22px,color-mix(in oklab,var(--os-color-text) 10%,transparent) 22px 23px);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 10%,transparent 62%);mask-image:radial-gradient(circle at 50% 50%,#000 10%,transparent 62%);}\n.st[data-texture=\"right\"] .st__topo{top:-420px;right:-360px;transform:rotate(18deg);}\n.st[data-texture=\"left\"] .st__topo{bottom:-460px;left:-380px;transform:rotate(-12deg);}\n.st[data-texture=\"none\"] .st__topo{display:none;}\n.st__notch{position:absolute;top:0;left:50%;width:1px;height:72px;transform:translateX(-50%);background:linear-gradient(var(--os-color-accent),transparent);opacity:.8;}\n.st__notch::after{content:\"\";position:absolute;top:0;left:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--os-color-accent);}\n.st__in{max-width:1120px;margin:0 auto;padding:clamp(88px,10vw,136px) 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:start;}\n.st__eye{margin:0 0 var(--os-space-sm);color:var(--os-color-accent);letter-spacing:.28em;text-transform:uppercase;}\n.st__title{margin:0;font-family:var(--os-font-heading);text-transform:uppercase;letter-spacing:.02em;line-height:1.04;color:var(--os-color-heading);white-space:pre-line;text-wrap:balance;}\n.st__rule{display:block;width:72px;height:3px;margin-top:var(--os-space-lg);background:var(--os-color-accent);box-shadow:24px 0 0 -1px color-mix(in oklab,var(--os-color-accent) 40%,transparent),48px 0 0 -1px color-mix(in oklab,var(--os-color-accent) 18%,transparent);}\n.st__body{color:color-mix(in oklab,var(--os-color-text) 86%,transparent);border-left:1px solid color-mix(in oklab,var(--os-color-text) 16%,transparent);padding-left:clamp(20px,3vw,40px);}\n.st__body p{margin:0 0 1em;}\n.st__body p:last-child{margin-bottom:0;}\n.st__cta{margin-top:var(--os-space-lg)!important;}\n.st__btn{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:2px;background:var(--os-color-accent);color:var(--os-color-accent-text);font-family:var(--os-font-body);font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease;}\n.st__btn:hover{transform:translateY(-2px);}\n.st__btn:focus-visible{outline:2px solid var(--os-color-accent);outline-offset:3px;}\n.st__quote{grid-column:1/-1;position:relative;margin:var(--os-space-xl) 0 0;padding:var(--os-space-xl) 0 0 clamp(56px,8vw,110px);border-top:1px solid color-mix(in oklab,var(--os-color-text) 14%,transparent);}\n.st__quote p{margin:0;max-width:24ch;font-family:var(--os-font-heading);text-transform:uppercase;letter-spacing:.02em;line-height:1.12;color:var(--os-color-heading);}\n.st__mark{position:absolute;left:0;top:calc(var(--os-space-xl) - .1em);font-family:var(--os-font-heading);font-size:var(--os-type-display-font-size);line-height:1;color:var(--os-color-accent);}\n@media (max-width:767px){.st__in{grid-template-columns:minmax(0,1fr);}.st__body{border-left:0;padding-left:0;border-top:1px solid color-mix(in oklab,var(--os-color-text) 16%,transparent);padding-top:var(--os-space-lg);}.st__quote{padding-left:48px;}}\n@media (prefers-reduced-motion:reduce){.st__btn{transition:none}.st__btn:hover{transform:none}}",
+  "section": {
+    "width": "full",
+    "padding": {
+      "d": "none",
+      "m": "none"
+    }
+  },
+  "ai": {
+    "purpose": "A statement section with heading, text, optional quote and button.",
+    "whenToUse": "Explaining what the community is, introducing the men, retreats.",
+    "avoid": "Long text over about 120 words."
+  }
+}

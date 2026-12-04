@@ -1,0 +1,98 @@
+{
+  "name": "cl-episodes",
+  "label": "Centerline podcast",
+  "description": "A podcast feature: show name, hosts, description and button on the left; a numbered episode list on the right with ember markers.",
+  "version": 1,
+  "category": "media",
+  "fields": {
+    "about": {
+      "kind": "text",
+      "label": "About the show",
+      "optional": true,
+      "maxLength": 420,
+      "multiline": true
+    },
+    "cta": {
+      "kind": "link",
+      "label": "Button link",
+      "optional": true
+    },
+    "ctaLabel": {
+      "kind": "text",
+      "label": "Button label",
+      "optional": true,
+      "maxLength": 40
+    },
+    "episodes": {
+      "kind": "list",
+      "label": "Episodes",
+      "fields": {
+        "link": {
+          "kind": "link",
+          "label": "Link"
+        },
+        "num": {
+          "kind": "text",
+          "label": "Number or tag",
+          "maxLength": 12
+        },
+        "title": {
+          "kind": "text",
+          "label": "Title",
+          "maxLength": 140
+        }
+      },
+      "min": 1,
+      "max": 20,
+      "itemLabel": "title"
+    },
+    "eyebrow": {
+      "kind": "text",
+      "label": "Small line above",
+      "optional": true,
+      "maxLength": 60
+    },
+    "hosts": {
+      "kind": "text",
+      "label": "Hosts",
+      "optional": true,
+      "maxLength": 120
+    },
+    "show": {
+      "kind": "text",
+      "label": "Show name",
+      "maxLength": 80
+    }
+  },
+  "defaults": {
+    "about": "About the show.",
+    "ctaLabel": "All episodes",
+    "episodes": [
+      {
+        "link": {
+          "type": "url",
+          "url": "https://example.com/e"
+        },
+        "num": "Ep 13",
+        "title": "Season 1 wrap-up"
+      }
+    ],
+    "eyebrow": "Podcast",
+    "hosts": "Hosted by Jeff Howard & Micha Kurz",
+    "show": "The Better Bozo"
+  },
+  "template": "<div class=\"ep\">\n  <div class=\"ep__notch\" aria-hidden=\"true\"></div>\n  <div class=\"ep__wave\" aria-hidden=\"true\"></div>\n  <div class=\"ep__in\">\n    <div class=\"ep__side\">\n      {{#if eyebrow}}<p class=\"ep__eye os-type-eyebrow\">{{eyebrow}}</p>{{/if}}\n      <h2 class=\"ep__show os-type-h1\">{{show}}</h2>\n      {{#if hosts}}<p class=\"ep__hosts os-type-small\">{{hosts}}</p>{{/if}}\n      {{#if about}}<p class=\"ep__about\">{{about}}</p>{{/if}}\n      {{#if cta}}{{#link cta class=\"ep__btn\"}}{{ctaLabel}}{{/link}}{{/if}}\n    </div>\n    <ol class=\"ep__list\">\n      {{#each episodes}}<li>{{#link link class=\"ep__item\"}}<span class=\"ep__num\">{{num}}</span><span class=\"ep__title\">{{title}}</span><span class=\"ep__play\" aria-hidden=\"true\"></span>{{/link}}</li>{{/each}}\n    </ol>\n  </div>\n</div>",
+  "css": ":scope{position:relative;overflow:hidden;isolation:isolate;}\n.ep__notch{position:absolute;top:0;left:50%;width:1px;height:64px;transform:translateX(-50%);background:linear-gradient(var(--os-color-accent),transparent);opacity:.7;}\n.ep__notch::after{content:\"\";position:absolute;top:0;left:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--os-color-accent);}\n.ep__wave{position:absolute;left:-10%;right:-10%;bottom:0;height:180px;z-index:-1;opacity:.5;background:repeating-linear-gradient(90deg,transparent 0 6px,color-mix(in oklab,var(--os-color-accent) 30%,transparent) 6px 8px);-webkit-mask-image:linear-gradient(to top,#000,transparent),radial-gradient(ellipse 60% 100% at 30% 100%,#000,transparent 70%);-webkit-mask-composite:source-in;mask-image:radial-gradient(ellipse 45% 100% at 25% 100%,#000 10%,transparent 70%);}\n.ep__in{max-width:1120px;margin:0 auto;padding:clamp(80px,9vw,128px) 24px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px);align-items:start;}\n.ep__side{position:sticky;top:110px;}\n.ep__eye{margin:0 0 var(--os-space-sm);color:var(--os-color-accent);letter-spacing:.28em;text-transform:uppercase;}\n.ep__show{margin:0;font-family:var(--os-font-heading);text-transform:uppercase;letter-spacing:.02em;line-height:1.02;color:var(--os-color-heading);}\n.ep__hosts{margin:var(--os-space-sm) 0 0;letter-spacing:.14em;text-transform:uppercase;color:var(--os-color-accent);}\n.ep__about{margin:var(--os-space-md) 0 0;color:color-mix(in oklab,var(--os-color-text) 82%,transparent);}\n.ep__btn{display:inline-flex;align-items:center;min-height:50px;margin-top:var(--os-space-lg);padding:0 28px;border-radius:2px;background:var(--os-color-accent);color:var(--os-color-accent-text);font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease;}\n.ep__btn:hover{transform:translateY(-2px);}\n.ep__btn:focus-visible,.ep__item:focus-visible{outline:2px solid var(--os-color-accent);outline-offset:3px;}\n.ep__list{list-style:none;margin:0;padding:0;border-top:1px solid color-mix(in oklab,var(--os-color-text) 16%,transparent);}\n.ep__list li{border-bottom:1px solid color-mix(in oklab,var(--os-color-text) 12%,transparent);}\n.ep__item{display:grid;grid-template-columns:76px minmax(0,1fr) 28px;align-items:center;gap:var(--os-space-sm);min-height:56px;padding:12px 8px;color:var(--os-color-text);text-decoration:none;transition:background .2s ease,padding .2s ease;}\n.ep__num{font-family:var(--os-font-heading);letter-spacing:.08em;text-transform:uppercase;color:var(--os-color-accent);}\n.ep__play{width:26px;height:26px;border:1px solid color-mix(in oklab,var(--os-color-accent) 60%,transparent);border-radius:50%;position:relative;transition:background .2s ease;}\n.ep__play::after{content:\"\";position:absolute;left:10px;top:7px;border-left:8px solid var(--os-color-accent);border-top:6px solid transparent;border-bottom:6px solid transparent;}\n.ep__item:hover{background:color-mix(in oklab,var(--os-color-accent) 9%,transparent);padding-left:16px;color:var(--os-color-heading);}\n.ep__item:hover .ep__play{background:color-mix(in oklab,var(--os-color-accent) 20%,transparent);}\n@media (max-width:767px){.ep__in{grid-template-columns:minmax(0,1fr);}.ep__side{position:static;}.ep__item{grid-template-columns:58px minmax(0,1fr) 26px;}}\n@media (prefers-reduced-motion:reduce){.ep__item,.ep__btn{transition:none}.ep__btn:hover{transform:none}}",
+  "section": {
+    "width": "full",
+    "padding": {
+      "d": "none",
+      "m": "none"
+    }
+  },
+  "ai": {
+    "purpose": "Podcast with an episode list.",
+    "whenToUse": "Resources page podcasts.",
+    "avoid": "More than 20 episodes."
+  }
+}
