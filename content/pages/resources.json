@@ -34,19 +34,9 @@
           "type": "component/cl-hero",
           "v": 1,
           "fields": {
-            "cta": {
-              "type": "url",
-              "url": "https://example.com/resources"
-            },
-            "ctaLabel": "Explore the resources",
             "eyebrow": "Resources",
             "headline": "Listen. Watch. Read.",
             "intro": "Podcasts, short videos, books and writing from the men of the Collective, gathered in one place.",
-            "more": {
-              "type": "url",
-              "url": "https://example.com/men"
-            },
-            "moreLabel": "Meet the men",
             "size": "compact",
             "jumps": [
               {

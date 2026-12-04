@@ -34,19 +34,9 @@
           "type": "component/cl-hero",
           "v": 1,
           "fields": {
-            "cta": {
-              "type": "url",
-              "url": "https://example.com/resources"
-            },
-            "ctaLabel": "Explore the resources",
             "eyebrow": "The men",
             "headline": "Meet the men.",
             "intro": "A therapist, a Zen priest and a healer. Each brings his own path, and together they hold space for men to grow.",
-            "more": {
-              "type": "url",
-              "url": "https://example.com/men"
-            },
-            "moreLabel": "Meet the men",
             "size": "compact",
             "jumps": [
               {
