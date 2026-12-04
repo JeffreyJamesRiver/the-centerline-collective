@@ -8,8 +8,9 @@
   },
   "sections": [
     {
-      "id": "sec_fp626ehhkf",
-      "preset": "starter/stack-12@1",
+      "id": "sec_rdnq3snmj8",
+      "preset": "component/cl-hero@1",
+      "label": "Centerline hero",
       "anchor": "top",
       "layout": {
         "mode": "stack",
@@ -17,59 +18,70 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_jkaebe8szj",
-          "type": "text",
+          "id": "blk_0dwhp5rt0d",
+          "type": "component/cl-hero",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "The men"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 1
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Meet the men."
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "A therapist, a Zen priest and a healer. Each brings his own path, and together they hold space for men to grow."
-                    }
-                  ]
+            "cta": {
+              "type": "url",
+              "url": "https://example.com/resources"
+            },
+            "ctaLabel": "Explore the resources",
+            "eyebrow": "The men",
+            "headline": "Meet the men.",
+            "intro": "A therapist, a Zen priest and a healer. Each brings his own path, and together they hold space for men to grow.",
+            "more": {
+              "type": "url",
+              "url": "https://example.com/men"
+            },
+            "moreLabel": "Meet the men",
+            "size": "compact",
+            "jumps": [
+              {
+                "label": "Jeffrey",
+                "link": {
+                  "anchor": "jeffrey",
+                  "page": "pg_gynyynjh6a",
+                  "type": "page"
                 }
-              ]
-            }
+              },
+              {
+                "label": "Keith",
+                "link": {
+                  "anchor": "keith",
+                  "page": "pg_gynyynjh6a",
+                  "type": "page"
+                }
+              },
+              {
+                "label": "Marco",
+                "link": {
+                  "anchor": "marco",
+                  "page": "pg_gynyynjh6a",
+                  "type": "page"
+                }
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "sec_3rfrmjnzvv",
-      "preset": "starter/stack-12@1",
+      "id": "sec_gy9vkreyaq",
+      "preset": "component/cl-man@1",
+      "label": "Centerline profile",
       "anchor": "jeffrey",
       "layout": {
         "mode": "stack",
@@ -77,50 +89,25 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_2pyad0nd3s",
-          "type": "text",
+          "id": "blk_w1vm3b7kar",
+          "type": "component/cl-man",
           "v": 1,
           "fields": {
-            "content": {
+            "bio": {
               "type": "doc",
               "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "JJH"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Jeffrey James Howard"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Psychotherapist · Men's group leader · Soul guide"
-                    }
-                  ]
-                },
                 {
                   "type": "paragraph",
                   "content": [
@@ -144,50 +131,62 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Based in Boulder, Colorado, Jeffrey leads The Men's Soul Fire men's group, weekend intensives and wilderness rites of passage, and co-hosts The Better Bozo podcast with Micha Kurz."
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "PsychotherapySomaticsMen's groupsWilderness rites"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "jeffreyjames.coach",
-                      "marks": [
-                        {
-                          "type": "link",
-                          "attrs": {
-                            "href": "https://jeffreyjames.coach/",
-                            "newTab": true
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "The Better Bozo podcast"
+                      "text": "Based in Boulder, Colorado, Jeffrey leads The Men's Soul Fire men's group, weekend intensives and wilderness rites of passage. He co-hosts The Better Bozo podcast with Micha Kurz and writes about men's work in his Substack, In The River."
                     }
                   ]
                 }
               ]
-            }
+            },
+            "initials": "JJH",
+            "links": [
+              {
+                "label": "jeffreyjames.coach",
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames.coach/"
+                }
+              },
+              {
+                "label": "In The River (Substack)",
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/"
+                }
+              },
+              {
+                "label": "The Better Bozo",
+                "link": {
+                  "anchor": "podcasts",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              }
+            ],
+            "name": "Jeffrey James Howard",
+            "role": "Psychotherapist · Men's group leader · Soul guide",
+            "side": "left",
+            "tags": [
+              {
+                "label": "Psychotherapy"
+              },
+              {
+                "label": "Somatics"
+              },
+              {
+                "label": "Men's groups"
+              },
+              {
+                "label": "Wilderness rites"
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "sec_0mcvdeekw4",
-      "preset": "starter/stack-12@1",
+      "id": "sec_3pfs6wq8j0",
+      "preset": "component/cl-man@1",
+      "label": "Centerline profile",
       "anchor": "keith",
       "layout": {
         "mode": "stack",
@@ -195,50 +194,25 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_sysfpshbsn",
-          "type": "text",
+          "id": "blk_0tmk62v2y0",
+          "type": "component/cl-man",
           "v": 1,
           "fields": {
-            "content": {
+            "bio": {
               "type": "doc",
               "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "KMS"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Keith Martin-Smith"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Zen priest · Author · Martial arts teacher · Coach"
-                    }
-                  ]
-                },
                 {
                   "type": "paragraph",
                   "content": [
@@ -305,7 +279,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ". He hosts The Integral Edge on Integral Life, where he explores masculinity, shadow and human development, and he coaches people through identity-level transitions in leadership, career and relationships."
+                      "text": ". He hosts The Integral Edge on Integral Life, exploring masculinity, shadow and human development, and he coaches people through identity-level transitions in leadership, career and relationships."
                     }
                   ]
                 },
@@ -317,47 +291,60 @@
                       "text": "In the men's circle he is known for direct challenge, deep insight, and a path to strength with heart."
                     }
                   ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "ZenKung fuWritingCoaching"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "keithmartinsmith.com",
-                      "marks": [
-                        {
-                          "type": "link",
-                          "attrs": {
-                            "href": "https://www.keithmartinsmith.com/",
-                            "newTab": true
-                          }
-                        }
-                      ]
-                    },
-                    {
-                      "type": "text",
-                      "text": "Keith's books"
-                    }
-                  ]
                 }
               ]
-            }
+            },
+            "initials": "KMS",
+            "links": [
+              {
+                "label": "keithmartinsmith.com",
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/"
+                }
+              },
+              {
+                "label": "Keith's books",
+                "link": {
+                  "anchor": "books",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              },
+              {
+                "label": "The Integral Edge",
+                "link": {
+                  "anchor": "integral-edge",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              }
+            ],
+            "name": "Keith Martin-Smith",
+            "role": "Zen priest · Author · Martial arts teacher · Coach",
+            "side": "right",
+            "tags": [
+              {
+                "label": "Zen"
+              },
+              {
+                "label": "Kung fu"
+              },
+              {
+                "label": "Writing"
+              },
+              {
+                "label": "Coaching"
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "sec_vnf6dmy9d8",
-      "preset": "starter/stack-12@1",
+      "id": "sec_v0rc8ke2yb",
+      "preset": "component/cl-man@1",
+      "label": "Centerline profile",
       "anchor": "marco",
       "layout": {
         "mode": "stack",
@@ -365,50 +352,25 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_fd27sbpkf7",
-          "type": "text",
+          "id": "blk_zmz4mgpc2y",
+          "type": "component/cl-man",
           "v": 1,
           "fields": {
-            "content": {
+            "bio": {
               "type": "doc",
               "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "ML"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Marco Chung-Shu Lam"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Acupuncturist · Herbalist · Land steward · Martial artist"
-                    }
-                  ]
-                },
                 {
                   "type": "paragraph",
                   "content": [
@@ -435,34 +397,44 @@
                       "text": "Marco has been in the same men's group as Keith for nearly twenty years. In the circle he brings heart, open curiosity, joy and grounded wisdom."
                     }
                   ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Chinese medicineQigongPermaculturePaochuan"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Marco on the Evolving Earth Podcast"
-                    }
-                  ]
                 }
               ]
-            }
+            },
+            "initials": "ML",
+            "links": [
+              {
+                "label": "Marco on Evolving Earth",
+                "link": {
+                  "type": "url",
+                  "url": "https://podbay.fm/p/evolving-earth-podcast/e/1589896800"
+                }
+              }
+            ],
+            "name": "Marco Chung-Shu Lam",
+            "role": "Acupuncturist · Herbalist · Land steward · Martial artist",
+            "side": "left",
+            "tags": [
+              {
+                "label": "Chinese medicine"
+              },
+              {
+                "label": "Qigong"
+              },
+              {
+                "label": "Permaculture"
+              },
+              {
+                "label": "Paochuan"
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "sec_tamz064n1a",
-      "preset": "starter/stack-12@1",
+      "id": "sec_wsh175ps63",
+      "preset": "component/cl-statement@1",
+      "label": "Centerline statement",
       "anchor": "together",
       "layout": {
         "mode": "stack",
@@ -470,18 +442,23 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_rbk9rdb469",
-          "type": "text",
+          "id": "blk_xy5j13yect",
+          "type": "component/cl-statement",
           "v": 1,
           "fields": {
-            "content": {
+            "body": {
               "type": "doc",
               "content": [
                 {
@@ -489,19 +466,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Together"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Retreats at Elkstone Farm"
+                      "text": "Jeffrey, Keith and Marco co-lead immersive men's weekends at Elkstone Farm in Steamboat Springs, Colorado, including The Grounded Man and The Integrated Man."
                     }
                   ]
                 },
@@ -510,30 +475,20 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Jeffrey, Keith and Marco co-lead immersive men's weekends at Elkstone Farm in Steamboat Springs, Colorado, including The Grounded Man and The Integrated Man. These retreats are for men who want to stop drifting and build a life with strength, heart and accountability."
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "See the retreat at Elkstone Farm",
-                      "marks": [
-                        {
-                          "type": "link",
-                          "attrs": {
-                            "href": "https://elkstonefarm.com/event/mens-retreat-the-integrated-man-september2026/",
-                            "newTab": true
-                          }
-                        }
-                      ]
+                      "text": "These retreats are for men who want to stop drifting and build a life with strength, heart and accountability."
                     }
                   ]
                 }
               ]
-            }
+            },
+            "eyebrow": "Together",
+            "headline": "Retreats at\nElkstone Farm",
+            "texture": "right",
+            "cta": {
+              "type": "url",
+              "url": "https://elkstonefarm.com/event/mens-retreat-the-integrated-man-september2026/"
+            },
+            "ctaLabel": "See the retreat"
           }
         }
       ]
