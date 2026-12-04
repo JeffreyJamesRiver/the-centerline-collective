@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "The Centerline Collective"
+  },
+  "tokens": {
+    "colors": {
+      "char": {
+        "value": "#141412",
+        "role": "background"
+      },
+      "ink": {
+        "value": "#1c1e1a"
+      },
+      "forest": {
+        "value": "#2f3d2c"
+      },
+      "forest-deep": {
+        "value": "#1f2a1e"
+      },
+      "bone": {
+        "value": "#efe7d8",
+        "role": "text"
+      },
+      "sand": {
+        "value": "#c9bfae"
+      },
+      "muted": {
+        "value": "#a59d8f",
+        "role": "text-muted"
+      },
+      "ember": {
+        "value": "#d2692a",
+        "role": "brand"
+      },
+      "ember-hi": {
+        "value": "#e8823f"
+      }
+    },
+    "fonts": {
+      "heading": {
+        "family": "Oswald",
+        "google": true
+      },
+      "body": {
+        "family": "Source Sans 3",
+        "google": true
+      }
+    },
+    "type": {
+      "nav": {
+        "size": 14.4,
+        "letterSpacing": 0.12,
+        "case": "uppercase",
+        "font": "label"
+      },
+      "wordmark": {
+        "size": 16.8,
+        "letterSpacing": 0.14,
+        "case": "uppercase",
+        "font": "label"
+      },
+      "button": {
+        "size": 15.2,
+        "letterSpacing": 0.14,
+        "case": "uppercase",
+        "font": "label"
+      }
+    }
+  },
+  "rules": [
+    "The page's own sections were brought across as designer components: keep their look, edit their fields.",
+    "New sections: use the colours and fonts above through Site Styles (var(--os-color-…), var(--os-font-…))."
+  ],
+  "mapping": {
+    "notes": [
+      "Read your page’s styles: 9 colours, its fonts (Source Sans 3, Oswald) and 3 text styles.",
+      "Your brand colour #d2692a leads the palette (buttons, links and accents).",
+      "Page background #141412, text #efe7d8.",
+      "Your fonts (Oswald, Source Sans 3) are used as they are — free on Google Fonts and published with the site.",
+      "Text sizes kept: button 15.2px, nav 14.4px, wordmark 16.8px.",
+      "15 colour pairings were nudged so all text stays readable (WCAG AA), e.g. surface #f2f2f2 → #696969, surface-raised #ffffff → #696969, text #efe7d8 → #f1e9d9.",
+      "Body text contrast 15.3:1.",
+      "Your page's own colours and fonts were kept; the brand files you added are in the design system for Claude."
+    ],
+    "contrast": [
+      {
+        "theme": "light",
+        "role": "surface",
+        "from": "#f2f2f2",
+        "to": "#696969",
+        "against": "text"
+      },
+      {
+        "theme": "light",
+        "role": "surface-raised",
+        "from": "#ffffff",
+        "to": "#696969",
+        "against": "text"
+      },
+      {
+        "theme": "light",
+        "role": "text",
+        "from": "#efe7d8",
+        "to": "#f1e9d9",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "heading",
+        "from": "#131313",
+        "to": "#eaeaea",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "text-muted",
+        "from": "#a59d8f",
+        "to": "#f1e9d9",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "link",
+        "from": "#903e00",
+        "to": "#ffe4d7",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "accent",
+        "from": "#d2692a",
+        "to": "#ffae84",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "focus",
+        "from": "#b24e00",
+        "to": "#ffae84",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "success",
+        "from": "#007835",
+        "to": "#9effb3",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "warning",
+        "from": "#8a5600",
+        "to": "#ffe6c9",
+        "against": "surface"
+      },
+      {
+        "theme": "light",
+        "role": "danger",
+        "from": "#b32322",
+        "to": "#ffe4e0",
+        "against": "surface"
+      },
+      {
+        "theme": "brand",
+        "role": "text-muted",
+        "from": "#4f1f00",
+        "to": "#391400",
+        "against": "background"
+      },
+      {
+        "theme": "brand",
+        "role": "success",
+        "from": "#003f18",
+        "to": "#00250c",
+        "against": "background"
+      },
+      {
+        "theme": "brand",
+        "role": "warning",
+        "from": "#492b00",
+        "to": "#2f1b00",
+        "against": "background"
+      },
+      {
+        "theme": "brand",
+        "role": "danger",
+        "from": "#660005",
+        "to": "#480003",
+        "against": "background"
+      }
+    ]
+  },
+  "components": {},
+  "sources": [
+    {
+      "kind": "html",
+      "name": "page.zip",
+      "format": "html",
+      "at": "2026-12-03T23:56:50.334Z"
+    }
+  ],
+  "updatedAt": "2026-12-03T23:56:50.334Z",
+  "brief": {
+    "about": "A community hub for men to learn, grow, expand, and come home to their power. Brings together the work of Jeffrey James Howard, Keith Martin-Smith and Marco Lam: podcasts, short videos, books and writing on men's work.",
+    "audience": "Men looking for grounded men's work. They come to explore resources (podcasts, videos, books, writing) and get to know the men behind the community. Offerings will be added later.",
+    "feeling": [
+      "masculine",
+      "grounded",
+      "firelit"
+    ],
+    "notes": "Working name only (The Centerline Collective) — may change. Three pages: Home, The Men, Resources. Photos of the men to come; monogram placeholders for now. No offerings yet."
+  }
+}

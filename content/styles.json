@@ -1,0 +1,66 @@
+{
+  "choices": {
+    "palette": {
+      "brand": "#d2692a",
+      "neutral": "pure",
+      "contrast": "standard",
+      "source": "brand"
+    },
+    "pairing": "playfair-source-sans",
+    "density": "comfortable",
+    "shape": "soft",
+    "buttons": "solid",
+    "motion": "subtle",
+    "imageTreatment": "none",
+    "typography": {
+      "heading": {
+        "family": "Oswald",
+        "category": "sans-serif"
+      },
+      "body": {
+        "family": "Source Sans 3",
+        "category": "sans-serif"
+      },
+      "scale": {
+        "button": {
+          "size": 15.2,
+          "letterSpacing": 0.14,
+          "case": "uppercase",
+          "font": "body"
+        },
+        "nav": {
+          "size": 14.4,
+          "letterSpacing": 0.12,
+          "case": "uppercase",
+          "font": "body"
+        },
+        "wordmark": {
+          "size": 16.8,
+          "letterSpacing": 0.14,
+          "case": "uppercase",
+          "font": "body"
+        }
+      }
+    }
+  },
+  "overrides": {
+    "color": {
+      "background": {
+        "$value": "#141412",
+        "$type": "color"
+      },
+      "text": {
+        "$value": "#efe7d8",
+        "$type": "color"
+      },
+      "text-muted": {
+        "$value": "#a59d8f",
+        "$type": "color"
+      },
+      "accent": {
+        "$value": "#d2692a",
+        "$type": "color"
+      }
+    }
+  }
+}

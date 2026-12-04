@@ -1,0 +1,82 @@
+{
+  "title": "The Centerline Collective",
+  "tagline": "A community hub for men to learn, grow, expand, and come home to their power.",
+  "nav": [
+    {
+      "type": "page",
+      "page": "pg_0skkp2jszb",
+      "label": "Home"
+    },
+    {
+      "type": "page",
+      "page": "pg_gynyynjh6a",
+      "label": "The Men"
+    },
+    {
+      "type": "page",
+      "page": "pg_c67tc53bda",
+      "label": "Resources"
+    }
+  ],
+  "header": {
+    "variant": "classic-left",
+    "sticky": true,
+    "transparentOnHero": false,
+    "mobileMenu": "fullscreen",
+    "colorTheme": "dark"
+  },
+  "footer": {
+    "id": "sec_gawg5bxbj9",
+    "label": "Footer",
+    "layout": {
+      "mode": "stack",
+      "columns": {
+        "d": [
+          12
+        ]
+      }
+    },
+    "style": {
+      "colorTheme": "dark"
+    },
+    "blocks": [
+      {
+        "id": "blk_fkq6b4dwk1",
+        "type": "text",
+        "v": 1,
+        "fields": {
+          "content": {
+            "type": "doc",
+            "content": [
+              {
+                "type": "paragraph",
+                "content": [
+                  {
+                    "type": "text",
+                    "text": "© 2026 The Centerline Collective"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "social": [
+    {
+      "network": "youtube",
+      "url": "https://youtu.be/1NXfZ6OBQQI"
+    }
+  ],
+  "seo": {
+    "titleTemplate": "%s — The Centerline Collective",
+    "description": "A community hub for men to learn, grow, expand, and come home to their power."
+  },
+  "locale": "en",
+  "integrations": {
+    "analytics": false,
+    "bookingUrl": null,
+    "stripeConnected": false
+  }
+}
