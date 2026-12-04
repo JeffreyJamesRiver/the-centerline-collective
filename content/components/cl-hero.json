@@ -1,0 +1,113 @@
+{
+  "name": "cl-hero",
+  "label": "Centerline hero",
+  "description": "Firelit opening with topographic contour lines, a glowing centerline, grain texture and a mountain ridge.",
+  "version": 1,
+  "category": "hero",
+  "fields": {
+    "cta": {
+      "kind": "link",
+      "label": "Main button link",
+      "optional": true
+    },
+    "ctaLabel": {
+      "kind": "text",
+      "label": "Main button label",
+      "optional": true,
+      "maxLength": 40
+    },
+    "eyebrow": {
+      "kind": "text",
+      "label": "Small line above",
+      "optional": true,
+      "maxLength": 60
+    },
+    "headline": {
+      "kind": "text",
+      "label": "Headline",
+      "maxLength": 80
+    },
+    "intro": {
+      "kind": "text",
+      "label": "Introduction",
+      "optional": true,
+      "maxLength": 260,
+      "multiline": true
+    },
+    "jumps": {
+      "kind": "list",
+      "label": "Jump links",
+      "optional": true,
+      "fields": {
+        "label": {
+          "kind": "text",
+          "label": "Label",
+          "maxLength": 30
+        },
+        "link": {
+          "kind": "link",
+          "label": "Link"
+        }
+      },
+      "min": 0,
+      "max": 6,
+      "itemLabel": "label"
+    },
+    "more": {
+      "kind": "link",
+      "label": "Second button link",
+      "optional": true
+    },
+    "moreLabel": {
+      "kind": "text",
+      "label": "Second button label",
+      "optional": true,
+      "maxLength": 40
+    },
+    "size": {
+      "kind": "select",
+      "label": "Size",
+      "options": [
+        {
+          "value": "full",
+          "label": "Full (home page)"
+        },
+        {
+          "value": "compact",
+          "label": "Compact (inner pages)"
+        }
+      ]
+    }
+  },
+  "defaults": {
+    "cta": {
+      "type": "url",
+      "url": "https://example.com/resources"
+    },
+    "ctaLabel": "Explore the resources",
+    "eyebrow": "A community for men",
+    "headline": "Come home to your power.",
+    "intro": "A gathering place for men to learn, grow, expand, and return to the center of who they are.",
+    "more": {
+      "type": "url",
+      "url": "https://example.com/men"
+    },
+    "moreLabel": "Meet the men",
+    "size": "full"
+  },
+  "template": "<div class=\"h\" data-size=\"{{size}}\">\n  <div class=\"h__topo\" aria-hidden=\"true\"></div>\n  <div class=\"h__grain\" aria-hidden=\"true\"></div>\n  <div class=\"h__line\" aria-hidden=\"true\"></div>\n  <div class=\"h__in\">\n    {{#if eyebrow}}<p class=\"h__eye\"><span class=\"h__tick\" aria-hidden=\"true\"></span>{{eyebrow}}<span class=\"h__tick\" aria-hidden=\"true\"></span></p>{{/if}}\n    <h1 class=\"h__title os-type-display\">{{headline}}</h1>\n    {{#if intro}}<p class=\"h__intro os-type-lead\">{{intro}}</p>{{/if}}\n    {{#if cta}}<div class=\"h__btns\">{{#link cta class=\"h__btn h__btn--solid\"}}{{ctaLabel}}{{/link}}{{#if more}}{{#link more class=\"h__btn h__btn--ghost\"}}{{moreLabel}}{{/link}}{{/if}}</div>{{/if}}\n    {{#if jumps}}<div class=\"h__jumps\">{{#each jumps}}{{#link link class=\"h__jump\"}}{{label}}{{/link}}{{/each}}</div>{{/if}}\n  </div>\n  <svg class=\"h__ridge\" viewBox=\"0 0 1440 160\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path class=\"h__r1\" d=\"M0 160V112L90 84L150 96L240 52L330 88L410 70L470 92L560 34L640 80L720 22L790 70L860 56L940 92L1030 48L1110 84L1190 60L1270 96L1350 72L1440 98V160Z\"/><path class=\"h__r2\" d=\"M0 160V134L140 108L260 128L400 98L540 130L660 110L760 132L900 104L1040 128L1180 106L1320 130L1440 116V160Z\"/></svg>\n</div>",
+  "css": ":scope{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse 60% 55% at 50% 112%,color-mix(in oklab,var(--os-color-accent) 42%,transparent),transparent 72%),radial-gradient(ellipse 40% 40% at 88% 8%,color-mix(in oklab,#2f3d2c 70%,transparent),transparent 70%),linear-gradient(180deg,var(--os-color-background) 0%,color-mix(in oklab,var(--os-color-background) 78%,#2f3d2c) 100%);}\n.h__topo{position:absolute;inset:-25%;z-index:-2;transform:rotate(-9deg);background:repeating-radial-gradient(ellipse 120% 80% at 74% 34%,transparent 0 30px,color-mix(in oklab,var(--os-color-text) 9%,transparent) 30px 31px),repeating-radial-gradient(ellipse 90% 70% at 18% 78%,transparent 0 38px,color-mix(in oklab,var(--os-color-accent) 16%,transparent) 38px 39px);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 50%,#000 20%,transparent 78%);mask-image:radial-gradient(ellipse 70% 60% at 50% 50%,#000 20%,transparent 78%);}\n.h__grain{position:absolute;inset:0;z-index:-1;opacity:.07;mix-blend-mode:overlay;background-image:url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\");}\n.h__line{position:absolute;left:50%;top:0;bottom:0;width:2px;z-index:-1;transform:translateX(-50%);background:linear-gradient(180deg,transparent,color-mix(in oklab,var(--os-color-accent) 55%,transparent) 45%,var(--os-color-accent) 78%,transparent 96%);opacity:.6;}\n.h__line::after{content:\"\";position:absolute;left:50%;bottom:18%;width:12px;height:12px;border:2px solid var(--os-color-accent);background:var(--os-color-background);transform:translateX(-50%) rotate(45deg);box-shadow:0 0 18px color-mix(in oklab,var(--os-color-accent) 70%,transparent);}\n.h__in{position:relative;max-width:1120px;margin:0 auto;padding:clamp(96px,13vw,176px) 24px clamp(150px,16vw,230px);text-align:center;}\n.h__eye{display:inline-flex;align-items:center;gap:14px;margin:0 0 var(--os-space-md);font-family:var(--os-font-label);font-size:var(--os-type-eyebrow-font-size);letter-spacing:.3em;text-transform:uppercase;color:var(--os-color-accent);}\n.h__tick{display:inline-block;width:28px;height:1px;background:currentColor;opacity:.7;}\n.h__title{margin:0 auto;max-width:14ch;font-family:var(--os-font-heading);text-transform:uppercase;letter-spacing:.02em;line-height:1;color:var(--os-color-heading);text-wrap:balance;text-shadow:0 2px 30px color-mix(in oklab,var(--os-color-background) 80%,transparent);}\n.h__intro{max-width:36em;margin:var(--os-space-lg) auto 0;color:color-mix(in oklab,var(--os-color-text) 82%,transparent);}\n.h__btns{display:flex;flex-wrap:wrap;gap:var(--os-space-sm);justify-content:center;margin-top:var(--os-space-xl);}\n.h__btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;border-radius:2px;font-family:var(--os-font-body);font-weight:600;font-size:.92rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease,background .2s ease,color .2s ease;}\n.h__btn--solid{background:var(--os-color-accent);color:var(--os-color-accent-text,#131313);box-shadow:0 8px 30px -10px color-mix(in oklab,var(--os-color-accent) 80%,transparent);}\n.h__btn--ghost{border:1px solid color-mix(in oklab,var(--os-color-text) 45%,transparent);color:var(--os-color-text);background:color-mix(in oklab,var(--os-color-background) 40%,transparent);}\n.h__btn:hover{transform:translateY(-2px);}\n.h__btn--ghost:hover{border-color:var(--os-color-accent);color:var(--os-color-accent);}\n.h__btn:focus-visible,.h__jump:focus-visible{outline:2px solid var(--os-color-focus,var(--os-color-accent));outline-offset:3px;}\n.h__jumps{display:flex;flex-wrap:wrap;gap:10px;margin-top:var(--os-space-xl);}\n.h__jump{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid color-mix(in oklab,var(--os-color-text) 25%,transparent);border-radius:999px;color:var(--os-color-text);text-decoration:none;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;transition:border-color .2s,color .2s;}\n.h__jump:hover{border-color:var(--os-color-accent);color:var(--os-color-accent);}\n.h__ridge{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(70px,10vw,140px);z-index:-1;}\n.h__r1{fill:color-mix(in oklab,var(--os-color-background) 75%,#2f3d2c);opacity:.9;}\n.h__r2{fill:var(--os-color-background);}\n.h[data-size=\"compact\"] .h__in{text-align:left;padding:clamp(72px,9vw,120px) 24px clamp(110px,12vw,170px) 56px;}\n.h[data-size=\"compact\"] .h__title{margin:0;max-width:18ch;font-size:var(--os-type-h1-font-size);}\n.h[data-size=\"compact\"] .h__intro{margin-left:0;}\n.h[data-size=\"compact\"] .h__btns{justify-content:flex-start;}\n.h[data-size=\"compact\"] .h__line{left:max(24px,calc((100% - 1120px)/2 + 24px));transform:none;top:0;bottom:auto;height:72%;}\n.h[data-size=\"compact\"] .h__line::after{left:1px;bottom:auto;top:30%;}\n.h__in>*{animation:h-rise .9s cubic-bezier(.2,.7,.2,1) both;}\n.h__in>*:nth-child(2){animation-delay:.08s}.h__in>*:nth-child(3){animation-delay:.16s}.h__in>*:nth-child(4){animation-delay:.24s}\n@keyframes h-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}\n@media (max-width:767px){.h__in{padding-top:88px;padding-bottom:120px}.h__btns{flex-direction:column;align-items:stretch}.h[data-size=\"compact\"] .h__in{padding-left:44px;padding-right:20px}.h[data-size=\"compact\"] .h__line{left:20px}}\n@media (prefers-reduced-motion:reduce){.h__in>*{animation:none}.h__btn{transition:none}.h__btn:hover{transform:none}}",
+  "section": {
+    "width": "full",
+    "padding": {
+      "d": "none",
+      "m": "none"
+    },
+    "colorTheme": "light"
+  },
+  "ai": {
+    "purpose": "Opening section with the Centerline texture: contour lines, centerline, ridge.",
+    "whenToUse": "First section of each page. Full on home, compact on inner pages.",
+    "avoid": "More than one per page."
+  }
+}
