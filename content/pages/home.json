@@ -210,7 +210,25 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Jeffrey is a psychotherapist, rite-of-passage guide and men's work leader who has spent years guiding men across the thresholds of their lives. He's joined by Keith Martin-Smith, a Zen priest and author, and Marco, a healer and land steward. Together they lead men's retreats."
+                      "text": "Jeffrey is a psychotherapist, rite-of-passage guide and men's work leader who has spent years guiding men across the thresholds of their lives. He's joined by Keith Martin-Smith, a Zen priest and author, and Marco, a healer and land steward."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "Between them, they've sat with men through their hardest seasons and their biggest breakthroughs. They lead men's retreats together, and they bring the same things to every circle, teaching and conversation here: a steady presence, a lot of heart, and real respect for the man in front of them."
+                    }
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "type": "text",
+                      "text": "You don't need to have it figured out to begin. You just need to show up."
                     }
                   ]
                 }
