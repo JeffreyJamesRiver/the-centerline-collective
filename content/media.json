@@ -15,5 +15,22 @@
     "placeholder": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/ACcZFAC/AFV75yJ/AAAAAElFTkSuQmCC",
     "originalName": "Screenshot 2026-12-09 at 5.14.39 PM.png",
     "createdAt": "2026-12-10T01:14:43.571Z"
+  },
+  "media/2026/12/screenshot-2026-12-09-at-5-15-47-pm-b674ad81.jpg": {
+    "id": "med_h235x43f1v",
+    "path": "media/2026/12/screenshot-2026-12-09-at-5-15-47-pm-b674ad81.jpg",
+    "kind": "image",
+    "mime": "image/jpeg",
+    "bytes": 151516,
+    "width": 1630,
+    "height": 1212,
+    "alt": "",
+    "focal": [
+      0.37,
+      0.38
+    ],
+    "placeholder": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/ADg4OAFUAKmLsDzdAAAAAElFTkSuQmCC",
+    "originalName": "Screenshot 2026-12-09 at 5.15.47 PM.png",
+    "createdAt": "2026-12-10T01:15:50.171Z"
   }
 }
