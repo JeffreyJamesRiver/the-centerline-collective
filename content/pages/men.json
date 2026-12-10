@@ -326,7 +326,11 @@
               {
                 "label": "Coaching"
               }
-            ]
+            ],
+            "photo": {
+              "src": "media/2026/12/screenshot-2026-12-09-at-5-15-47-pm-b674ad81.jpg",
+              "alt": ""
+            }
           }
         }
       ]
