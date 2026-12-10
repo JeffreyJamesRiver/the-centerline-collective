@@ -456,7 +456,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Jeffrey, Keith and Marco co-lead immersive men's weekends at Elkstone Farm in Steamboat Springs, Colorado, including The Grounded Man and The Integrated Man."
+                      "text": "Jeffrey, Keith and Marco co-lead immersive men's retreats, including The Grounded Man and The Integrated Man."
                     }
                   ]
                 },
@@ -465,20 +465,15 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "These retreats are for men who want to stop drifting and build a life with strength, heart and accountability."
+                      "text": "These retreats are for men who want to stop drifting and build a life with strength, heart and accountability. Upcoming dates will be shared here."
                     }
                   ]
                 }
               ]
             },
             "eyebrow": "Together",
-            "headline": "Retreats at\nElkstone Farm",
-            "texture": "right",
-            "cta": {
-              "type": "url",
-              "url": "https://elkstonefarm.com/event/mens-retreat-the-integrated-man-september2026/"
-            },
-            "ctaLabel": "See the retreat"
+            "headline": "Retreats,\ntogether",
+            "texture": "right"
           }
         }
       ]
