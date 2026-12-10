@@ -32,5 +32,22 @@
     "placeholder": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/ADg4OAFUAKmLsDzdAAAAAElFTkSuQmCC",
     "originalName": "Screenshot 2026-12-09 at 5.15.47 PM.png",
     "createdAt": "2026-12-10T01:15:50.171Z"
+  },
+  "media/2026/12/screenshot-2026-12-09-at-4-55-40-pm-5ae56684.jpg": {
+    "id": "med_r6txxvfmjp",
+    "path": "media/2026/12/screenshot-2026-12-09-at-4-55-40-pm-5ae56684.jpg",
+    "kind": "image",
+    "mime": "image/jpeg",
+    "bytes": 163733,
+    "width": 1556,
+    "height": 1024,
+    "alt": "",
+    "focal": [
+      0.52,
+      0.52
+    ],
+    "placeholder": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/ANmnAAPdAYE7RbeQAAAAAElFTkSuQmCC",
+    "originalName": "Screenshot 2026-12-09 at 4.55.40 PM.png",
+    "createdAt": "2026-12-10T01:17:11.807Z"
   }
 }
