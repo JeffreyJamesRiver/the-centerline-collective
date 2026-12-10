@@ -416,7 +416,11 @@
               {
                 "label": "Paochuan"
               }
-            ]
+            ],
+            "photo": {
+              "src": "media/2026/12/screenshot-2026-12-09-at-5-14-39-pm-64e50dee.jpg",
+              "alt": ""
+            }
           }
         }
       ]
