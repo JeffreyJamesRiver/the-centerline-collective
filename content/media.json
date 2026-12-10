@@ -1,0 +1,19 @@
+{
+  "media/2026/12/screenshot-2026-12-09-at-5-14-39-pm-64e50dee.jpg": {
+    "id": "med_m5hqbtfsa0",
+    "path": "media/2026/12/screenshot-2026-12-09-at-5-14-39-pm-64e50dee.jpg",
+    "kind": "image",
+    "mime": "image/jpeg",
+    "bytes": 156837,
+    "width": 1094,
+    "height": 1302,
+    "alt": "",
+    "focal": [
+      0.47,
+      0.4
+    ],
+    "placeholder": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAAD0lEQVR4AQEEAPv/ACcZFAC/AFV75yJ/AAAAAElFTkSuQmCC",
+    "originalName": "Screenshot 2026-12-09 at 5.14.39 PM.png",
+    "createdAt": "2026-12-10T01:14:43.571Z"
+  }
+}
