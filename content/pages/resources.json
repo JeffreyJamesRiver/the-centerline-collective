@@ -8,8 +8,9 @@
   },
   "sections": [
     {
-      "id": "sec_mp3gh77vy9",
-      "preset": "starter/stack-12@1",
+      "id": "sec_zw4q8bamjz",
+      "preset": "component/cl-hero@1",
+      "label": "Centerline hero",
       "anchor": "top",
       "layout": {
         "mode": "stack",
@@ -17,59 +18,68 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_6tf0a3hva1",
-          "type": "text",
+          "id": "blk_embzj52dqk",
+          "type": "component/cl-hero",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Resources"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 1
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Listen. Watch. Read."
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Podcasts, short videos, books and writing from the men of the Collective, gathered in one place."
-                    }
-                  ]
+            "eyebrow": "Resources",
+            "headline": "Listen. Watch. Read.",
+            "intro": "Podcasts, short videos, books and writing from the men of the Collective, gathered in one place.",
+            "size": "compact",
+            "jumps": [
+              {
+                "label": "Podcasts",
+                "link": {
+                  "anchor": "podcasts",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
                 }
-              ]
-            }
+              },
+              {
+                "label": "Videos",
+                "link": {
+                  "anchor": "videos",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              },
+              {
+                "label": "Books",
+                "link": {
+                  "anchor": "books",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              },
+              {
+                "label": "Writing",
+                "link": {
+                  "anchor": "writing",
+                  "page": "pg_c67tc53bda",
+                  "type": "page"
+                }
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "sec_rw20wpbn7h",
-      "preset": "starter/stack-12@1",
+      "id": "sec_s80sphwfhj",
+      "preset": "component/cl-episodes@1",
+      "label": "Centerline podcast",
       "anchor": "podcasts",
       "layout": {
         "mode": "stack",
@@ -77,894 +87,377 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_8qh6k7v99q",
-          "type": "text",
+          "id": "blk_6t0fzmekyg",
+          "type": "component/cl-episodes",
           "v": 1,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Podcasts"
-                    }
-                  ]
-                },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Podcasts"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "sec_w16nxh7qzz",
-      "preset": "starter/stack-12@1",
-      "layout": {
-        "mode": "stack",
-        "columns": {
-          "d": [
-            12
-          ]
-        }
-      },
-      "style": {
-        "colorTheme": "dark"
-      },
-      "blocks": [
-        {
-          "id": "blk_4hm5xjfnz4",
-          "type": "text",
-          "v": 1,
-          "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 3
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "The Better Bozo"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Hosted by Jeff Howard & Micha Kurz"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "As men, a lot is expected of us, and sometimes, confusingly, too much. Jeff and Micha made The Better Bozo to wade into the personal and collective dissonance men are living with, tease it apart, and help us all grow into the Better Bozos we hope to become."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_r7v7adp31r",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "All episodes",
-            "link": {
-              "type": "url",
-              "url": "https://www.buzzsprout.com/822157"
-            },
-            "role": "primary"
-          }
-        },
-        {
-          "id": "blk_1ytf0e4enc",
-          "type": "text",
-          "v": 1,
-          "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "bulletList",
-                  "content": [
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 13Season 1 wrap-up with Micha and Jeff",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/0knuvoaUAxNido7yVgVA5x",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 12Piéter Van Winkle on men's work, initiation and purpose",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/2JUIqqojVYeqg1X9zFG8H6",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 11Ariel Vegosen on gender, sex, and the difference between them",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/4vEsvwuTlVFiUJhvBkE3gb",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 10Stephanie Lepp of the podcast Reckonings",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/77S8sGxG1iqT1RdgpGwjUL",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 9Andrew Boyd on A Better Catastrophe & the Post-Asshole Man",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/4PL5CdAsfLt4POV0u4QLlk",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 8Robyn Swirling on sexual harassment in the workplace & strategies for change",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/4R6PC7xrIFL6pB6bkR72q6",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "BonusJason Lange, founder of Evolutionary.Men & filmmaker",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/67oZXiYPFcg47jXnSYRHkn",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 7Jason Lange, founder of Evolutionary.Men & filmmaker",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/5uM8oUd4MT3XIz23OlnQrP",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 6Abraham Lateiner of Freedom Beyond",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/0kQllZEJWwmMbFu1cruGSo",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "BonusSteve Benedetto, civil rights lawyer",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/4oM9pkpeipJixIMVYDS7IM",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 5Steve Benedetto, civil rights lawyer",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/1r2EI7w8j0pOpF6S05AviS",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 4The Reverend Teri D. Ciacchi, MSW",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/2HGLo5PC5XA4ip7DVL2Bfb",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 3Josh Schott & Greg Horwitch, Organizing White Men for Collective Liberation",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/2CW4Xln0DQvmszhA3puOmr",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "Ep 2Get to know the Bozos, part 2",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://open.spotify.com/episode/1JUpCeNiwcHyGlY6xuWZZT",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "sec_a8kcwagfr3",
-      "preset": "starter/stack-12@1",
-      "layout": {
-        "mode": "stack",
-        "columns": {
-          "d": [
-            12
-          ]
-        }
-      },
-      "style": {
-        "colorTheme": "dark"
-      },
-      "blocks": [
-        {
-          "id": "blk_xffzvrre1w",
-          "type": "text",
-          "v": 1,
-          "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 3
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "The Integral Edge"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Hosted by Keith Martin-Smith · Integral Life"
-                    }
-                  ]
-                },
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Keith's show on masculinity, shadow, awakening and human development. These are the episodes most focused on men's work."
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_11rpwe5z07",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "Listen on Spotify",
-            "link": {
-              "type": "url",
-              "url": "https://open.spotify.com/show/2YhjfdbPe380VHGYY4nnl7"
-            },
-            "role": "secondary"
-          }
-        },
-        {
-          "id": "blk_hm8mbp82v6",
-          "type": "text",
-          "v": 1,
-          "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "bulletList",
-                  "content": [
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "MenRedefining the Masculine (Without Losing the Man)",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/?p=409568",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "MenThe Sword and the Lotus: Sacred Masculinity in a Time of Metacrisis",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/the-sword-and-the-lotus-sacred-masculinity-in-a-time-of-metacrisis",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "MenMen, Meaning, and the Rise of the New Right, with Jason Lange & Raymond Fismer",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/men-meaning-and-the-rise-of-the-new-right/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "LifeHow to Build a Life Worth Living, with David Arrell",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/how-to-build-a-life-worth-living/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "LifeFrom Attainment to Attunement, with David Arrell",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/from-attainment-to-attunement/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "LifeBecoming Whole in a Divided World, with David Arrell",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/becoming-whole-in-a-divided-world/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "ShadowThe Sacred Gap: Shadow, Trauma, and the Post-Tragic Life, with Alexander Love",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/the-sacred-gap-shadow-trauma-and-the-post-tragic-life/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "BodyAwakening Through the Body, with Miles Kessler",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/awakening-through-the-body/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    {
-                      "type": "listItem",
-                      "content": [
-                        {
-                          "type": "paragraph",
-                          "content": [
-                            {
-                              "type": "text",
-                              "text": "ZenWaking Up Was the Easy Part, with Zen priest Chad Bennett",
-                              "marks": [
-                                {
-                                  "type": "link",
-                                  "attrs": {
-                                    "href": "https://integrallife.com/waking-up-was-the-easy-part/",
-                                    "newTab": true
-                                  }
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "sec_417vggtpew",
-      "preset": "starter/stack-12@1",
-      "layout": {
-        "mode": "stack",
-        "columns": {
-          "d": [
-            12
-          ]
-        }
-      },
-      "style": {
-        "colorTheme": "dark"
-      },
-      "blocks": [
-        {
-          "id": "blk_nf7hm99pbv",
-          "type": "text",
-          "v": 1,
-          "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 3
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Guest appearances"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_3ejffww4zg",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
+            "about": "As men, a lot is expected of us, and sometimes, confusingly, too much. Jeff and Micha made The Better Bozo to wade into the personal and collective dissonance men are living with, tease it apart, and help us all grow into the Better Bozos we hope to become.",
+            "ctaLabel": "All episodes",
+            "episodes": [
               {
-                "heading": "Lean Into Discomfort: Lessons from Men's Groups",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "What led Jeff to men's groups, what actually happens in those meetings, and the growth that comes from slowing down and leaning into discomfort."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/0knuvoaUAxNido7yVgVA5x"
+                },
+                "num": "Ep 13",
+                "title": "Looking back on Season 1, with Micha & Jeff"
               },
               {
-                "heading": "Permaculture, Plant Teachers & Becoming an Integrated Human",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Marco on permaculture, Chinese medicine, fulfilling our spiritual contract, and repairing our relationship with the natural world."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2JUIqqojVYeqg1X9zFG8H6"
+                },
+                "num": "Ep 12",
+                "title": "Men's work, initiation & purpose, with Piéter Van Winkle"
               },
               {
-                "heading": "Integrated Martial Arts",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Keith on martial arts, writing, Zen and men's coaching."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4vEsvwuTlVFiUJhvBkE3gb"
+                },
+                "num": "Ep 11",
+                "title": "Gender, sex & the difference between them, with Ariel Vegosen"
               },
               {
-                "heading": "A Heart Blown Open",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Keith on his book and Jun Po's Mondo Zen, a path that joins awakening with emotional maturity."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/77S8sGxG1iqT1RdgpGwjUL"
+                },
+                "num": "Ep 10",
+                "title": "How people change their hearts & minds, with Stephanie Lepp of Reckonings"
               },
               {
-                "heading": "Zen, Kung Fu & Post-Modern Spirituality",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "How Keith found meditation, and his path through Tibetan and Zen Buddhism and the martial arts."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4PL5CdAsfLt4POV0u4QLlk"
+                },
+                "num": "Ep 9",
+                "title": "A Better Catastrophe & the Post-Asshole Man, with Andrew Boyd"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4R6PC7xrIFL6pB6bkR72q6"
+                },
+                "num": "Ep 8",
+                "title": "Sexual harassment at work & strategies for change, with Robyn Swirling"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/67oZXiYPFcg47jXnSYRHkn"
+                },
+                "num": "Bonus",
+                "title": "Men's groups & Evolutionary.Men (bonus), with founder Jason Lange"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/5uM8oUd4MT3XIz23OlnQrP"
+                },
+                "num": "Ep 7",
+                "title": "Men's groups & Evolutionary.Men, with founder & filmmaker Jason Lange"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/0kQllZEJWwmMbFu1cruGSo"
+                },
+                "num": "Ep 6",
+                "title": "Abraham Lateiner of Freedom Beyond"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/4oM9pkpeipJixIMVYDS7IM"
+                },
+                "num": "Bonus",
+                "title": "Civil rights & challenging unjust systems (bonus), with lawyer Steve Benedetto"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/1r2EI7w8j0pOpF6S05AviS"
+                },
+                "num": "Ep 5",
+                "title": "Civil rights & challenging unjust systems, with lawyer Steve Benedetto"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2HGLo5PC5XA4ip7DVL2Bfb"
+                },
+                "num": "Ep 4",
+                "title": "The Reverend Teri D. Ciacchi, MSW"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/2CW4Xln0DQvmszhA3puOmr"
+                },
+                "num": "Ep 3",
+                "title": "Organizing white men for collective liberation, with Josh Schott & Greg Horwitch"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://open.spotify.com/episode/1JUpCeNiwcHyGlY6xuWZZT"
+                },
+                "num": "Ep 2",
+                "title": "Get to know the Bozos, part 2"
               }
             ],
-            "columns": "4",
-            "aspect": "4:5"
+            "eyebrow": "Podcast",
+            "hosts": "Hosted by Jeff Howard & Micha Kurz",
+            "show": "The Better Bozo",
+            "cta": {
+              "type": "url",
+              "url": "https://www.buzzsprout.com/822157"
+            }
           }
         }
       ]
     },
     {
-      "id": "sec_gap6merw4e",
-      "preset": "starter/stack-12@1",
+      "id": "sec_h68qhp6w5y",
+      "preset": "component/cl-episodes@1",
+      "label": "Centerline podcast",
+      "anchor": "integral-edge",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_frg69h12v9",
+          "type": "component/cl-episodes",
+          "v": 1,
+          "fields": {
+            "about": "Keith's show on masculinity, shadow, awakening and human development. These are the episodes most focused on men's work and living well.",
+            "ctaLabel": "Listen on Spotify",
+            "episodes": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/?p=409568"
+                },
+                "num": "Men",
+                "title": "Redefining the Masculine (Without Losing the Man)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/the-sword-and-the-lotus-sacred-masculinity-in-a-time-of-metacrisis"
+                },
+                "num": "Men",
+                "title": "The Sword and the Lotus: Sacred Masculinity in a Time of Metacrisis"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/men-meaning-and-the-rise-of-the-new-right/"
+                },
+                "num": "Men",
+                "title": "Men, Meaning, and the Rise of the New Right, with Jason Lange & Raymond Fismer"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/how-to-build-a-life-worth-living/"
+                },
+                "num": "Life",
+                "title": "How to Build a Life Worth Living, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/from-attainment-to-attunement/"
+                },
+                "num": "Life",
+                "title": "From Attainment to Attunement, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/becoming-whole-in-a-divided-world/"
+                },
+                "num": "Life",
+                "title": "Becoming Whole in a Divided World, with David Arrell"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/the-sacred-gap-shadow-trauma-and-the-post-tragic-life/"
+                },
+                "num": "Shadow",
+                "title": "The Sacred Gap: Shadow, Trauma, and the Post-Tragic Life, with Alexander Love"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/awakening-through-the-body/"
+                },
+                "num": "Body",
+                "title": "Awakening Through the Body, with Miles Kessler"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://integrallife.com/waking-up-was-the-easy-part/"
+                },
+                "num": "Zen",
+                "title": "Waking Up Was the Easy Part, with Zen priest Chad Bennett"
+              }
+            ],
+            "eyebrow": "Podcast",
+            "hosts": "Hosted by Keith Martin-Smith · Integral Life",
+            "show": "The Integral Edge",
+            "cta": {
+              "type": "url",
+              "url": "https://open.spotify.com/show/2YhjfdbPe380VHGYY4nnl7"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_v7ttkanq03",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
+      "anchor": "guest-appearances",
+      "layout": {
+        "mode": "stack",
+        "columns": {
+          "d": [
+            12
+          ]
+        },
+        "width": "full"
+      },
+      "style": {
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
+      },
+      "blocks": [
+        {
+          "id": "blk_xt3yj0e0fw",
+          "type": "component/cl-cards",
+          "v": 2,
+          "fields": {
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://ourfabriq.com/podcast/lean-into-discomfort-lessons-from-mens-groups"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeff Howard · Fabriq",
+                "text": "What led Jeff to men's groups, what actually happens in those meetings, and the growth that comes from slowing down and leaning into discomfort.",
+                "title": "Lean Into Discomfort: Lessons from Men's Groups"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-1/B0C5QTY64L"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeffrey Howard · Interview",
+                "text": "Jeffrey on his work with men, women and men's groups in an emotion-focused, body-centered way.",
+                "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 1)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-2/B0C6FBDPQZ"
+                },
+                "linkLabel": "Listen",
+                "meta": "Jeffrey Howard · Interview",
+                "text": "Part two, including his men's groups on sex, intimacy, wound and sovereignty.",
+                "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 2)"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://podbay.fm/p/evolving-earth-podcast/e/1589896800"
+                },
+                "linkLabel": "Listen",
+                "meta": "Marco Lam · Evolving Earth #15",
+                "text": "Marco on permaculture, Chinese medicine, fulfilling our spiritual contract, and repairing our relationship with the natural world.",
+                "title": "Permaculture, Plant Teachers & Becoming an Integrated Human"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://playpodcasts.com/podcasts/buddhist-geeks/a-heart-blown-open"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · Buddhist Geeks",
+                "text": "Keith on his book and Jun Po's Mondo Zen, a path that joins awakening with emotional maturity.",
+                "title": "A Heart Blown Open"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.everand.com/podcast/697649395/27-Zen-Kung-Fu-and-Post-Modern-Spirituality-with-Keith-Martin-Smith"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · A State of Mind #27",
+                "text": "How Keith found meditation, and his path through Tibetan and Zen Buddhism and the martial arts.",
+                "title": "Zen, Kung Fu & Post-Modern Spirituality"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://everydaymartialartist.com/keith-m"
+                },
+                "linkLabel": "Listen",
+                "meta": "Keith Martin-Smith · Everyday Martial Artist #174",
+                "text": "Keith on martial arts, writing, Zen and men's coaching.",
+                "title": "Integrated Martial Arts"
+              }
+            ],
+            "columns": "3",
+            "eyebrow": "Podcasts",
+            "headline": "Guest appearances",
+            "numbered": "no",
+            "intro": "Conversations where Jeffrey, Keith and Marco are the guests.",
+            "icon": "mic",
+            "watermark": "Listen"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sec_ba5rxysve5",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
       "anchor": "videos",
       "layout": {
         "mode": "stack",
@@ -972,142 +465,78 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "dark-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_5dz08aq3jr",
-          "type": "text",
-          "v": 1,
+          "id": "blk_j23kyph2yj",
+          "type": "component/cl-cards",
+          "v": 2,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Videos"
-                    }
-                  ]
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://youtu.be/1NXfZ6OBQQI"
                 },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Short videos"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_3hzbywmrqz",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
-              {
-                "heading": "Redefining the Masculine",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Nearly everyone can define toxic masculinity. Few can say what healthy masculinity looks like. Keith takes that on."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith",
+                "text": "Nearly everyone can define toxic masculinity. Few can say what healthy masculinity looks like. Keith takes that on.",
+                "title": "Redefining the Masculine"
               },
               {
-                "heading": "Make Better Messes",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "A conversation on making better messes as men."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://youtu.be/EV2mlCO4xSI"
+                },
+                "linkLabel": "Watch",
+                "meta": "Episode 63",
+                "text": "A conversation on making better messes.",
+                "title": "Make Better Messes"
               },
               {
-                "heading": "Can You Choose Enlightenment?",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "A short Zen teaching from Keith."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.youtube.com/watch?v=Z6Yv3gVkYEI"
+                },
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith · Zen",
+                "text": "A short Zen teaching from Keith.",
+                "title": "Can You Choose Enlightenment?"
               },
               {
-                "heading": "A Beginner's Kung Fu Form",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "A beginner's form from the Northern Kung Fu lineage."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.youtube.com/watch?v=jGpkmAW76UE"
+                },
+                "linkLabel": "Watch",
+                "meta": "Keith Martin-Smith · Northern Kung Fu",
+                "text": "A beginner's form from the Northern Kung Fu lineage.",
+                "title": "A Beginner's Kung Fu Form"
               }
             ],
-            "columns": "4",
-            "aspect": "4:5"
-          }
-        },
-        {
-          "id": "blk_k9j0jb6bxe",
-          "type": "button",
-          "v": 1,
-          "fields": {
-            "label": "Keith's YouTube channel",
-            "link": {
-              "type": "url",
-              "url": "https://www.youtube.com/channel/UC2Iw8deqoEJoOTYmBKATwcg"
-            },
-            "role": "secondary"
+            "columns": "2",
+            "eyebrow": "Videos",
+            "headline": "Short videos",
+            "numbered": "yes",
+            "icon": "play",
+            "watermark": "Watch"
           }
         }
       ]
     },
     {
-      "id": "sec_0r32rsqxkb",
-      "preset": "starter/stack-12@1",
+      "id": "sec_db8tjbx3ez",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
       "anchor": "books",
       "layout": {
         "mode": "stack",
@@ -1115,129 +544,78 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light-accent",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_j544czz1z5",
-          "type": "text",
-          "v": 1,
+          "id": "blk_xk6y3k61n5",
+          "type": "component/cl-cards",
+          "v": 2,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Books"
-                    }
-                  ]
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/1583947647"
                 },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Books by Keith Martin-Smith"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_4hm4p0qnqb",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
-              {
-                "heading": "The Heart of Zen",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "With Jun Po Denis Kelly Roshi. Enlightenment, emotional maturity, and what it really takes to wake up. (North Atlantic Books, 2014)"
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "linkLabel": "Find the book",
+                "meta": "With Jun Po Denis Kelly Roshi · 2014",
+                "text": "Enlightenment, emotional maturity, and what it really takes to wake up.",
+                "title": "The Heart of Zen"
               },
               {
-                "heading": "When the Buddha Needs Therapy",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Where enlightened states meet healthy functioning in everyday life, including shadow, trauma and attachment. (Integral Life Publishing, 2022)"
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/"
+                },
+                "linkLabel": "Learn more",
+                "meta": "Integral Life Publishing · 2022",
+                "text": "Where enlightened states meet healthy functioning in everyday life, including shadow, trauma and attachment.",
+                "title": "When the Buddha Needs Therapy"
               },
               {
-                "heading": "A Heart Blown Open",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "The story of Keith's teacher, Jun Po Denis Kelly Roshi: a journey from a psychedelic awakening to a lifelong pursuit of Zen."
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/0578610353"
+                },
+                "linkLabel": "Find the book",
+                "meta": "Biography of Jun Po Denis Kelly Roshi",
+                "text": "The story of Keith's teacher: a journey from a psychedelic awakening to a lifelong pursuit of Zen.",
+                "title": "A Heart Blown Open"
               },
               {
-                "heading": "Only Everything",
-                "body": {
-                  "type": "doc",
-                  "content": [
-                    {
-                      "type": "paragraph",
-                      "content": [
-                        {
-                          "type": "text",
-                          "text": "Stories that are raw, riveting and relatable. (Perception Press, 2018)"
-                        }
-                      ]
-                    }
-                  ]
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.amazon.com/dp/0692116001"
+                },
+                "linkLabel": "Find the book",
+                "meta": "Perception Press · 2018",
+                "text": "Stories that are raw, riveting and relatable.",
+                "title": "Only Everything"
               }
             ],
-            "columns": "4",
-            "aspect": "4:5"
+            "columns": "2",
+            "eyebrow": "Books",
+            "headline": "Books by Keith Martin-Smith",
+            "numbered": "no",
+            "icon": "book",
+            "watermark": "Read"
           }
         }
       ]
     },
     {
-      "id": "sec_c8pw72xrac",
-      "preset": "starter/stack-12@1",
+      "id": "sec_n921dtghdk",
+      "preset": "component/cl-cards@1",
+      "label": "Centerline cards",
       "anchor": "writing",
       "layout": {
         "mode": "stack",
@@ -1245,89 +623,95 @@
           "d": [
             12
           ]
-        }
+        },
+        "width": "full"
       },
       "style": {
-        "colorTheme": "dark"
+        "colorTheme": "light",
+        "padding": {
+          "d": "none",
+          "m": "none"
+        }
       },
       "blocks": [
         {
-          "id": "blk_1f67w6jfsq",
-          "type": "text",
-          "v": 1,
+          "id": "blk_614hqvym2d",
+          "type": "component/cl-cards",
+          "v": 2,
           "fields": {
-            "content": {
-              "type": "doc",
-              "content": [
-                {
-                  "type": "paragraph",
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Writing"
-                    }
-                  ]
+            "cards": [
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/p/the-value-of-discomfort"
                 },
-                {
-                  "type": "heading",
-                  "attrs": {
-                    "level": 2
-                  },
-                  "content": [
-                    {
-                      "type": "text",
-                      "text": "Essays & articles"
-                    }
-                  ]
-                }
-              ]
-            }
-          }
-        },
-        {
-          "id": "blk_f116tp3m01",
-          "type": "columns",
-          "v": 1,
-          "fields": {
-            "items": [
-              {
-                "heading": "What is a Man? (and why does it matter?)",
-                "body": {
-                  "type": "doc",
-                  "content": []
-                }
+                "linkLabel": "Read",
+                "meta": "Jeffrey James · In The River",
+                "text": "A short essay on why discomfort is necessary, and even valuable.",
+                "title": "The Value of Discomfort"
               },
               {
-                "heading": "5 Problems with a Spiritual Identity",
-                "body": {
-                  "type": "doc",
-                  "content": []
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://jeffreyjames676896.substack.com/p/long-time-reader-first-time-poster"
+                },
+                "linkLabel": "Read",
+                "meta": "Jeffrey James · In The River",
+                "text": "On beginning something new: why Jeffrey started writing about men's work.",
+                "title": "Long Time Reader, First Time Poster"
               },
               {
-                "heading": "Why Do Spiritual Teachers Keep F@&king Up?",
-                "body": {
-                  "type": "doc",
-                  "content": []
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/what-is-a-man"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith",
+                "title": "What is a Man? (and why does it matter?)"
               },
               {
-                "heading": "Meet Jeff James Howard",
-                "body": {
-                  "type": "doc",
-                  "content": []
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/5-problems-with-a-spiritual-identity"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith",
+                "title": "5 Problems with a Spiritual Identity"
               },
               {
-                "heading": "Kung Fu and the Path of Integration",
-                "body": {
-                  "type": "doc",
-                  "content": []
-                }
+                "link": {
+                  "type": "url",
+                  "url": "https://www.keithmartinsmith.com/read/shadow-and-awakening-a-guide"
+                },
+                "linkLabel": "Read",
+                "meta": "Keith Martin-Smith · Shadow and awakening",
+                "title": "Why Do Spiritual Teachers Keep F@&king Up?"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://voyagedenver.com/interview/meet-jeff-james-howard-three-leaves-counseling-boulder/"
+                },
+                "linkLabel": "Read",
+                "meta": "Interview · Voyage Denver",
+                "title": "Meet Jeff James Howard"
+              },
+              {
+                "link": {
+                  "type": "url",
+                  "url": "https://buddhistdoor.net/?p=2228"
+                },
+                "linkLabel": "Read",
+                "meta": "Feature on Keith · Buddhistdoor Global",
+                "title": "Kung Fu and the Path of Integration"
               }
             ],
-            "columns": "4",
-            "aspect": "4:5"
+            "columns": "3",
+            "eyebrow": "Writing",
+            "headline": "Essays & articles",
+            "numbered": "no",
+            "icon": "pen",
+            "watermark": "Essays"
           }
         }
       ]

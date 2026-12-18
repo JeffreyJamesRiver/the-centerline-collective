@@ -1,5 +1,15 @@
 {
   "version": 1,
+  "brief": {
+    "about": "A community hub for men to learn, grow, expand, and come home to their power. Brings together the work of Jeffrey James Howard, Keith Martin-Smith and Marco Lam: podcasts, short videos, books and writing on men's work.",
+    "audience": "Men looking for grounded men's work. They come to explore resources (podcasts, videos, books, writing) and get to know the men behind the community. Offerings will be added later.",
+    "feeling": [
+      "masculine",
+      "grounded",
+      "firelit"
+    ],
+    "notes": "Working name only (The Centerline Collective) — may change. Three pages: Home, The Men, Resources. Photos of the men to come; monogram placeholders for now. No offerings yet."
+  },
   "brand": {
     "name": "The Centerline Collective"
   },
@@ -200,15 +210,5 @@
       "at": "2026-12-03T23:56:50.334Z"
     }
   ],
-  "updatedAt": "2026-12-03T23:56:50.334Z",
-  "brief": {
-    "about": "A community hub for men to learn, grow, expand, and come home to their power. Brings together the work of Jeffrey James Howard, Keith Martin-Smith and Marco Lam: podcasts, short videos, books and writing on men's work.",
-    "audience": "Men looking for grounded men's work. They come to explore resources (podcasts, videos, books, writing) and get to know the men behind the community. Offerings will be added later.",
-    "feeling": [
-      "masculine",
-      "grounded",
-      "firelit"
-    ],
-    "notes": "Working name only (The Centerline Collective) — may change. Three pages: Home, The Men, Resources. Photos of the men to come; monogram placeholders for now. No offerings yet."
-  }
+  "updatedAt": "2026-12-03T23:56:50.334Z"
 }
