@@ -103,7 +103,7 @@
           "type": "component/cl-episodes",
           "v": 1,
           "fields": {
-            "about": "As men, a lot is expected of us, and sometimes, confusingly, too much. Jeff and Micha made The Better Bozo to wade into the personal and collective dissonance men are living with, tease it apart, and help us all grow into the Better Bozos we hope to become.",
+            "about": "As men, a lot is expected of us, and sometimes, confusingly, too much. Jeffrey James and Micha made The Better Bozo to wade into the personal and collective dissonance men are living with, tease it apart, and help us all grow into the Better Bozos we hope to become.",
             "ctaLabel": "All episodes",
             "episodes": [
               {
@@ -112,7 +112,7 @@
                   "url": "https://open.spotify.com/episode/0knuvoaUAxNido7yVgVA5x"
                 },
                 "num": "Ep 13",
-                "title": "Looking back on Season 1, with Micha & Jeff"
+                "title": "Looking back on Season 1, with Micha & Jeffrey James"
               },
               {
                 "link": {
@@ -220,7 +220,7 @@
               }
             ],
             "eyebrow": "Podcast",
-            "hosts": "Hosted by Jeff Howard & Micha Kurz",
+            "hosts": "Hosted by Jeffrey James & Micha Kurz",
             "show": "The Better Bozo",
             "cta": {
               "type": "url",
@@ -378,8 +378,8 @@
                   "url": "https://ourfabriq.com/podcast/lean-into-discomfort-lessons-from-mens-groups"
                 },
                 "linkLabel": "Listen",
-                "meta": "Jeff Howard · Fabriq",
-                "text": "What led Jeff to men's groups, what actually happens in those meetings, and the growth that comes from slowing down and leaning into discomfort.",
+                "meta": "Jeffrey James · Fabriq",
+                "text": "What led Jeffrey to men's groups, what actually happens in those meetings, and the growth that comes from slowing down and leaning into discomfort.",
                 "title": "Lean Into Discomfort: Lessons from Men's Groups"
               },
               {
@@ -388,7 +388,7 @@
                   "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-1/B0C5QTY64L"
                 },
                 "linkLabel": "Listen",
-                "meta": "Jeffrey Howard · Interview",
+                "meta": "Jeffrey James · Interview",
                 "text": "Jeffrey on his work with men, women and men's groups in an emotion-focused, body-centered way.",
                 "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 1)"
               },
@@ -398,7 +398,7 @@
                   "url": "https://audible.co.uk/podcast/Jeffrey-Howard-Former-Therapist-Father-Partner-Soul-Guide-Mentor-Coach-Part-2/B0C6FBDPQZ"
                 },
                 "linkLabel": "Listen",
-                "meta": "Jeffrey Howard · Interview",
+                "meta": "Jeffrey James · Interview",
                 "text": "Part two, including his men's groups on sex, intimacy, wound and sovereignty.",
                 "title": "Father, Partner, Soul Guide, Mentor, Coach (Part 2)"
               },
@@ -694,7 +694,7 @@
                 },
                 "linkLabel": "Read",
                 "meta": "Interview · Voyage Denver",
-                "title": "Meet Jeff James Howard"
+                "title": "Meet Jeffrey James"
               },
               {
                 "link": {

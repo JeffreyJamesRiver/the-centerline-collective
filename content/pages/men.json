@@ -4,7 +4,7 @@
   "slug": "men",
   "seo": {
     "title": "The Men",
-    "description": "Meet Jeffrey James Howard, Keith Martin-Smith and Marco Lam."
+    "description": "Meet Jeffrey James, Keith Martin-Smith and Marco Lam."
   },
   "sections": [
     {
@@ -152,7 +152,7 @@
                 }
               }
             ],
-            "name": "Jeffrey James Howard",
+            "name": "Jeffrey James",
             "role": "Psychotherapist · Men's group leader · Soul guide",
             "side": "left",
             "tags": [
@@ -170,7 +170,7 @@
               }
             ],
             "photo": {
-              "alt": "Portrait of Jeffrey James Howard",
+              "alt": "Portrait of Jeffrey James",
               "src": "media/2026/12/screenshot-2026-12-09-at-4-55-40-pm-5ae56684.jpg"
             }
           }
@@ -531,7 +531,7 @@
             },
             "eyebrow": "Together",
             "headline": "Retreats,\ntogether",
-            "texture": "right"
+            "texture": "right-soft"
           }
         }
       ]
